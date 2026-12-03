@@ -1,0 +1,2001 @@
+ticket_id,created_date,category,priority,sla_hours,resolution_hours,sla_breached,status
+TKT0057,2026-01-01,Network,P3 Medium,24,20.44,No,Closed
+TKT0116,2026-01-01,Email & Collaboration,P2 High,8,12.77,Yes,Closed
+TKT0127,2026-01-01,Software Issue,P2 High,8,2.59,No,Closed
+TKT0577,2026-01-01,Software Issue,P2 High,8,6.84,No,Closed
+TKT1012,2026-01-01,Network,P4 Low,48,3.92,No,Closed
+TKT1218,2026-01-01,Network,P2 High,8,6.78,No,Closed
+TKT1531,2026-01-01,Hardware,P2 High,8,2.45,No,Closed
+TKT1541,2026-01-01,Email & Collaboration,P2 High,8,10.19,Yes,Closed
+TKT1572,2026-01-01,Network,P3 Medium,24,16.8,No,Closed
+TKT1579,2026-01-01,Login & Access,P1 Critical,4,2.66,No,Closed
+TKT1644,2026-01-01,Login & Access,P2 High,8,11.06,Yes,Closed
+TKT1677,2026-01-01,Hardware,P2 High,8,5.71,No,Closed
+TKT1855,2026-01-01,Login & Access,P2 High,8,8.18,Yes,Closed
+TKT1868,2026-01-01,Software Issue,P3 Medium,24,21.82,No,Closed
+TKT1903,2026-01-01,Software Issue,P2 High,8,9.8,Yes,Closed
+TKT0334,2026-01-02,Login & Access,P4 Low,48,9.58,No,Closed
+TKT0523,2026-01-02,Hardware,P3 Medium,24,24.98,Yes,Closed
+TKT0536,2026-01-02,Email & Collaboration,P2 High,8,8.47,Yes,Closed
+TKT0942,2026-01-02,Hardware,P2 High,8,5.68,No,Closed
+TKT1085,2026-01-02,Network,P4 Low,48,29.7,No,Closed
+TKT1203,2026-01-02,Software Issue,P4 Low,48,8.74,No,Closed
+TKT1229,2026-01-02,Login & Access,P2 High,8,15.0,Yes,Closed
+TKT1470,2026-01-02,Login & Access,P3 Medium,24,13.32,No,Closed
+TKT1931,2026-01-02,Software Issue,P3 Medium,24,30.19,Yes,Closed
+TKT0096,2026-01-03,Email & Collaboration,P3 Medium,24,23.18,No,Closed
+TKT0182,2026-01-03,Email & Collaboration,P3 Medium,24,14.69,No,Closed
+TKT0435,2026-01-03,Hardware,P2 High,8,8.18,Yes,Closed
+TKT0438,2026-01-03,Email & Collaboration,P2 High,8,10.98,Yes,Closed
+TKT0726,2026-01-03,Login & Access,P3 Medium,24,13.49,No,Closed
+TKT1063,2026-01-03,Network,P4 Low,48,24.45,No,Closed
+TKT1256,2026-01-03,Email & Collaboration,P3 Medium,24,32.04,Yes,Closed
+TKT1580,2026-01-03,Hardware,P3 Medium,24,20.38,No,Closed
+TKT1758,2026-01-03,Software Issue,P1 Critical,4,5.04,Yes,Closed
+TKT1954,2026-01-03,Email & Collaboration,P3 Medium,24,7.08,No,Closed
+TKT0203,2026-01-04,Hardware,P2 High,8,2.74,No,Closed
+TKT0238,2026-01-04,Login & Access,P2 High,8,7.31,No,Closed
+TKT0636,2026-01-04,Software Issue,P3 Medium,24,17.98,No,Closed
+TKT0887,2026-01-04,Network,P4 Low,48,0.5,No,Closed
+TKT1109,2026-01-04,Network,P3 Medium,24,11.4,No,Closed
+TKT1198,2026-01-04,Software Issue,P3 Medium,24,3.74,No,Closed
+TKT1230,2026-01-04,Login & Access,P4 Low,48,19.96,No,Closed
+TKT1460,2026-01-04,Login & Access,P4 Low,48,25.86,No,Closed
+TKT1467,2026-01-04,Email & Collaboration,P4 Low,48,47.14,No,Closed
+TKT1550,2026-01-04,Software Issue,P4 Low,48,0.5,No,Closed
+TKT1796,2026-01-04,Software Issue,P2 High,8,3.86,No,Closed
+TKT1830,2026-01-04,Network,P1 Critical,4,3.17,No,Closed
+TKT0033,2026-01-05,Software Issue,P3 Medium,24,15.75,No,Closed
+TKT0161,2026-01-05,Network,P3 Medium,24,0.5,No,Closed
+TKT0285,2026-01-05,Network,P3 Medium,24,18.42,No,Closed
+TKT0316,2026-01-05,Login & Access,P2 High,8,5.09,No,Closed
+TKT0440,2026-01-05,Login & Access,P4 Low,48,,No,Open
+TKT1178,2026-01-05,Login & Access,P4 Low,48,30.63,No,Closed
+TKT1759,2026-01-05,Login & Access,P2 High,8,6.86,No,Closed
+TKT0120,2026-01-06,Login & Access,P2 High,8,8.25,Yes,Closed
+TKT0365,2026-01-06,Software Issue,P3 Medium,24,20.44,No,Closed
+TKT0461,2026-01-06,Hardware,P4 Low,48,5.12,No,Closed
+TKT0482,2026-01-06,Hardware,P3 Medium,24,0.5,No,Closed
+TKT1278,2026-01-06,Software Issue,P3 Medium,24,8.17,No,Closed
+TKT1442,2026-01-06,Network,P2 High,8,2.98,No,Closed
+TKT1820,2026-01-06,Software Issue,P1 Critical,4,5.05,Yes,Closed
+TKT1917,2026-01-06,Network,P4 Low,48,23.22,No,Closed
+TKT1943,2026-01-06,Software Issue,P2 High,8,7.93,No,Closed
+TKT0121,2026-01-07,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT0140,2026-01-07,Login & Access,P4 Low,48,28.35,No,Closed
+TKT0623,2026-01-07,Network,P2 High,8,5.98,No,Closed
+TKT0664,2026-01-07,Hardware,P3 Medium,24,7.44,No,Closed
+TKT1244,2026-01-07,Software Issue,P4 Low,48,70.63,Yes,Closed
+TKT1261,2026-01-07,Software Issue,P2 High,8,1.71,No,Closed
+TKT1481,2026-01-07,Network,P3 Medium,24,31.86,Yes,Closed
+TKT1587,2026-01-07,Login & Access,P1 Critical,4,5.27,Yes,Closed
+TKT1599,2026-01-07,Hardware,P2 High,8,2.21,No,Closed
+TKT0610,2026-01-08,Login & Access,P2 High,8,3.73,No,Closed
+TKT0715,2026-01-08,Login & Access,P3 Medium,24,26.65,Yes,Closed
+TKT1415,2026-01-08,Software Issue,P4 Low,48,28.75,No,Closed
+TKT1448,2026-01-08,Network,P2 High,8,6.35,No,Closed
+TKT1488,2026-01-08,Login & Access,P2 High,8,6.63,No,Closed
+TKT1597,2026-01-08,Software Issue,P2 High,8,2.4,No,Closed
+TKT1635,2026-01-08,Hardware,P3 Medium,24,35.53,Yes,Closed
+TKT1723,2026-01-08,Email & Collaboration,P2 High,8,13.11,Yes,Closed
+TKT0015,2026-01-09,Login & Access,P3 Medium,24,35.84,Yes,Closed
+TKT0076,2026-01-09,Hardware,P2 High,8,7.85,No,Closed
+TKT0239,2026-01-09,Login & Access,P2 High,8,5.92,No,Closed
+TKT0434,2026-01-09,Hardware,P3 Medium,24,36.35,Yes,Closed
+TKT0454,2026-01-09,Software Issue,P3 Medium,24,,No,Open
+TKT0784,2026-01-09,Software Issue,P2 High,8,,No,Open
+TKT0897,2026-01-09,Hardware,P4 Low,48,19.94,No,Closed
+TKT0932,2026-01-09,Login & Access,P3 Medium,24,19.38,No,Closed
+TKT1010,2026-01-09,Software Issue,P1 Critical,4,,No,Open
+TKT1496,2026-01-09,Login & Access,P1 Critical,4,1.63,No,Closed
+TKT1675,2026-01-09,Network,P2 High,8,3.71,No,Closed
+TKT1731,2026-01-09,Network,P2 High,8,7.46,No,Closed
+TKT1735,2026-01-09,Email & Collaboration,P3 Medium,24,20.72,No,Closed
+TKT1774,2026-01-09,Login & Access,P3 Medium,24,11.9,No,Closed
+TKT1776,2026-01-09,Login & Access,P2 High,8,0.5,No,Closed
+TKT1787,2026-01-09,Network,P4 Low,48,31.96,No,Closed
+TKT0181,2026-01-10,Software Issue,P3 Medium,24,7.72,No,Closed
+TKT0369,2026-01-10,Email & Collaboration,P2 High,8,3.29,No,Closed
+TKT0449,2026-01-10,Software Issue,P3 Medium,24,16.65,No,Closed
+TKT0514,2026-01-10,Network,P2 High,8,6.43,No,Closed
+TKT0526,2026-01-10,Software Issue,P2 High,8,11.33,Yes,Closed
+TKT0637,2026-01-10,Software Issue,P2 High,8,11.56,Yes,Closed
+TKT0829,2026-01-10,Network,P3 Medium,24,11.17,No,Closed
+TKT1118,2026-01-10,Hardware,P2 High,8,6.36,No,Closed
+TKT1165,2026-01-10,Hardware,P2 High,8,3.41,No,Closed
+TKT1307,2026-01-10,Login & Access,P3 Medium,24,0.5,No,Closed
+TKT1606,2026-01-10,Software Issue,P3 Medium,24,12.0,No,Closed
+TKT1648,2026-01-10,Network,P3 Medium,24,9.83,No,Closed
+TKT1670,2026-01-10,Network,P4 Low,48,17.95,No,Closed
+TKT1837,2026-01-10,Login & Access,P4 Low,48,8.02,No,Closed
+TKT0035,2026-01-11,Network,P4 Low,48,9.24,No,Closed
+TKT0389,2026-01-11,Network,P2 High,8,11.57,Yes,Closed
+TKT0524,2026-01-11,Login & Access,P3 Medium,24,11.5,No,Closed
+TKT0573,2026-01-11,Software Issue,P3 Medium,24,,Yes,Open
+TKT0802,2026-01-11,Network,P3 Medium,24,27.19,Yes,Closed
+TKT1011,2026-01-11,Hardware,P2 High,8,4.5,No,Closed
+TKT1043,2026-01-11,Hardware,P3 Medium,24,9.11,No,Closed
+TKT1074,2026-01-11,Software Issue,P4 Low,48,14.19,No,Closed
+TKT1199,2026-01-11,Login & Access,P1 Critical,4,3.46,No,Closed
+TKT1210,2026-01-11,Software Issue,P3 Medium,24,42.89,Yes,Closed
+TKT1227,2026-01-11,Email & Collaboration,P2 High,8,10.85,Yes,Closed
+TKT1505,2026-01-11,Login & Access,P2 High,8,12.82,Yes,Closed
+TKT1539,2026-01-11,Network,P2 High,8,7.61,No,Closed
+TKT1555,2026-01-11,Network,P1 Critical,4,2.91,No,Closed
+TKT1828,2026-01-11,Login & Access,P2 High,8,,No,Open
+TKT1878,2026-01-11,Hardware,P2 High,8,8.33,Yes,Closed
+TKT0185,2026-01-12,Software Issue,P2 High,8,13.24,Yes,Closed
+TKT0315,2026-01-12,Network,P4 Low,48,18.8,No,Closed
+TKT0616,2026-01-12,Software Issue,P4 Low,48,43.55,No,Closed
+TKT0644,2026-01-12,Email & Collaboration,P1 Critical,4,3.72,No,Closed
+TKT0753,2026-01-12,Software Issue,P1 Critical,4,4.28,Yes,Closed
+TKT1045,2026-01-12,Software Issue,P2 High,8,10.07,Yes,Closed
+TKT1348,2026-01-12,Hardware,P3 Medium,24,12.04,No,Closed
+TKT1540,2026-01-12,Network,P4 Low,48,22.68,No,Closed
+TKT1562,2026-01-12,Login & Access,P4 Low,48,24.86,No,Closed
+TKT1645,2026-01-12,Hardware,P3 Medium,24,21.05,No,Closed
+TKT1678,2026-01-12,Email & Collaboration,P4 Low,48,44.18,No,Closed
+TKT0045,2026-01-13,Hardware,P3 Medium,24,10.6,No,Closed
+TKT0549,2026-01-13,Login & Access,P4 Low,48,17.79,No,Closed
+TKT0619,2026-01-13,Hardware,P4 Low,48,40.58,No,Closed
+TKT0627,2026-01-13,Network,P2 High,8,10.97,Yes,Closed
+TKT0797,2026-01-13,Software Issue,P3 Medium,24,8.42,No,Closed
+TKT0843,2026-01-13,Software Issue,P4 Low,48,34.95,No,Closed
+TKT1019,2026-01-13,Login & Access,P4 Low,48,30.78,No,Closed
+TKT1139,2026-01-13,Login & Access,P3 Medium,24,17.86,No,Closed
+TKT1166,2026-01-13,Login & Access,P2 High,8,0.5,No,Closed
+TKT1571,2026-01-13,Software Issue,P1 Critical,4,3.46,No,Closed
+TKT1877,2026-01-13,Network,P4 Low,48,,Yes,Open
+TKT0187,2026-01-14,Hardware,P1 Critical,4,,No,Open
+TKT0197,2026-01-14,Email & Collaboration,P4 Low,48,19.97,No,Closed
+TKT0317,2026-01-14,Software Issue,P2 High,8,10.52,Yes,Closed
+TKT0374,2026-01-14,Login & Access,P3 Medium,24,19.04,No,Closed
+TKT0483,2026-01-14,Email & Collaboration,P3 Medium,24,38.81,Yes,Closed
+TKT0550,2026-01-14,Software Issue,P2 High,8,14.22,Yes,Closed
+TKT1110,2026-01-14,Email & Collaboration,P4 Low,48,23.51,No,Closed
+TKT1504,2026-01-14,Software Issue,P3 Medium,24,17.91,No,Closed
+TKT1910,2026-01-14,Software Issue,P4 Low,48,24.35,No,Closed
+TKT1941,2026-01-14,Login & Access,P4 Low,48,20.44,No,Closed
+TKT1990,2026-01-14,Software Issue,P3 Medium,24,26.85,Yes,Closed
+TKT0249,2026-01-15,Software Issue,P1 Critical,4,2.45,No,Closed
+TKT0264,2026-01-15,Network,P3 Medium,24,,No,Open
+TKT0576,2026-01-15,Network,P4 Low,48,39.9,No,Closed
+TKT0738,2026-01-15,Software Issue,P3 Medium,24,,No,Open
+TKT0877,2026-01-15,Software Issue,P2 High,8,7.83,No,Closed
+TKT1072,2026-01-15,Hardware,P2 High,8,4.26,No,Closed
+TKT1103,2026-01-15,Network,P3 Medium,24,38.7,Yes,Closed
+TKT1398,2026-01-15,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT1475,2026-01-15,Login & Access,P4 Low,48,3.62,No,Closed
+TKT1697,2026-01-15,Software Issue,P3 Medium,24,,No,Open
+TKT1711,2026-01-15,Email & Collaboration,P3 Medium,24,19.72,No,Closed
+TKT1981,2026-01-15,Login & Access,P2 High,8,9.67,Yes,Closed
+TKT0137,2026-01-16,Hardware,P4 Low,48,0.5,No,Closed
+TKT0179,2026-01-16,Login & Access,P4 Low,48,28.49,No,Closed
+TKT0229,2026-01-16,Login & Access,P3 Medium,24,26.85,Yes,Closed
+TKT0617,2026-01-16,Login & Access,P4 Low,48,34.43,No,Closed
+TKT1292,2026-01-16,Login & Access,P2 High,8,11.27,Yes,Closed
+TKT1474,2026-01-16,Software Issue,P4 Low,48,47.76,No,Closed
+TKT1763,2026-01-16,Login & Access,P3 Medium,24,8.39,No,Closed
+TKT1851,2026-01-16,Email & Collaboration,P4 Low,48,31.17,No,Closed
+TKT1940,2026-01-16,Network,P4 Low,48,0.5,No,Closed
+TKT0776,2026-01-17,Software Issue,P4 Low,48,40.83,No,Closed
+TKT0996,2026-01-17,Network,P2 High,8,9.94,Yes,Closed
+TKT1511,2026-01-17,Software Issue,P3 Medium,24,15.0,No,Closed
+TKT1892,2026-01-17,Hardware,P3 Medium,24,18.16,No,Closed
+TKT1992,2026-01-17,Email & Collaboration,P4 Low,48,14.43,No,Closed
+TKT0090,2026-01-18,Login & Access,P4 Low,48,19.85,No,Closed
+TKT0353,2026-01-18,Network,P3 Medium,24,,Yes,Open
+TKT0477,2026-01-18,Login & Access,P3 Medium,24,26.51,Yes,Closed
+TKT0659,2026-01-18,Software Issue,P3 Medium,24,14.8,No,Closed
+TKT0735,2026-01-18,Software Issue,P3 Medium,24,13.88,No,Closed
+TKT0927,2026-01-18,Network,P1 Critical,4,1.2,No,Closed
+TKT0989,2026-01-18,Email & Collaboration,P3 Medium,24,24.09,Yes,Closed
+TKT1148,2026-01-18,Email & Collaboration,P4 Low,48,53.57,Yes,Closed
+TKT1417,2026-01-18,Software Issue,P1 Critical,4,4.42,Yes,Closed
+TKT1437,2026-01-18,Hardware,P4 Low,48,23.54,No,Closed
+TKT1519,2026-01-18,Email & Collaboration,P4 Low,48,21.95,No,Closed
+TKT1552,2026-01-18,Email & Collaboration,P3 Medium,24,18.82,No,Closed
+TKT0194,2026-01-19,Email & Collaboration,P2 High,8,8.26,Yes,Closed
+TKT0253,2026-01-19,Email & Collaboration,P4 Low,48,,No,Open
+TKT0335,2026-01-19,Software Issue,P3 Medium,24,11.11,No,Closed
+TKT0505,2026-01-19,Hardware,P3 Medium,24,11.78,No,Closed
+TKT0562,2026-01-19,Login & Access,P4 Low,48,57.07,Yes,Closed
+TKT0789,2026-01-19,Login & Access,P3 Medium,24,20.76,No,Closed
+TKT0889,2026-01-19,Software Issue,P2 High,8,7.95,No,Closed
+TKT1042,2026-01-19,Hardware,P4 Low,48,33.22,No,Closed
+TKT1287,2026-01-19,Login & Access,P3 Medium,24,2.45,No,Closed
+TKT1543,2026-01-19,Email & Collaboration,P2 High,8,4.53,No,Closed
+TKT1745,2026-01-19,Email & Collaboration,P1 Critical,4,5.75,Yes,Closed
+TKT1766,2026-01-19,Hardware,P3 Medium,24,,No,Open
+TKT1840,2026-01-19,Login & Access,P3 Medium,24,28.43,Yes,Closed
+TKT1921,2026-01-19,Network,P2 High,8,10.04,Yes,Closed
+TKT0018,2026-01-20,Network,P3 Medium,24,16.46,No,Closed
+TKT0191,2026-01-20,Network,P4 Low,48,0.5,No,Closed
+TKT0864,2026-01-20,Hardware,P2 High,8,8.5,Yes,Closed
+TKT1325,2026-01-20,Hardware,P4 Low,48,42.73,No,Closed
+TKT1397,2026-01-20,Login & Access,P3 Medium,24,16.14,No,Closed
+TKT1841,2026-01-20,Software Issue,P3 Medium,24,43.92,Yes,Closed
+TKT1933,2026-01-20,Login & Access,P1 Critical,4,3.84,No,Closed
+TKT1983,2026-01-20,Network,P4 Low,48,27.37,No,Closed
+TKT0030,2026-01-21,Network,P2 High,8,10.72,Yes,Closed
+TKT0098,2026-01-21,Network,P2 High,8,8.34,Yes,Closed
+TKT0273,2026-01-21,Software Issue,P3 Medium,24,12.87,No,Closed
+TKT0349,2026-01-21,Network,P3 Medium,24,13.78,No,Closed
+TKT0350,2026-01-21,Email & Collaboration,P3 Medium,24,0.5,No,Closed
+TKT0822,2026-01-21,Software Issue,P2 High,8,5.46,No,Closed
+TKT0849,2026-01-21,Network,P3 Medium,24,16.85,No,Closed
+TKT1147,2026-01-21,Login & Access,P2 High,8,13.57,Yes,Closed
+TKT1239,2026-01-21,Email & Collaboration,P3 Medium,24,14.48,No,Closed
+TKT1464,2026-01-21,Login & Access,P3 Medium,24,,No,Open
+TKT1655,2026-01-21,Email & Collaboration,P1 Critical,4,4.45,Yes,Closed
+TKT1950,2026-01-21,Software Issue,P4 Low,48,8.68,No,Closed
+TKT1985,2026-01-21,Login & Access,P1 Critical,4,4.49,Yes,Closed
+TKT0145,2026-01-22,Hardware,P4 Low,48,54.19,Yes,Closed
+TKT0183,2026-01-22,Software Issue,P3 Medium,24,24.95,Yes,Closed
+TKT0392,2026-01-22,Software Issue,P1 Critical,4,2.35,No,Closed
+TKT0464,2026-01-22,Login & Access,P4 Low,48,24.31,No,Closed
+TKT0485,2026-01-22,Software Issue,P3 Medium,24,28.33,Yes,Closed
+TKT0529,2026-01-22,Login & Access,P3 Medium,24,38.25,Yes,Closed
+TKT0548,2026-01-22,Login & Access,P3 Medium,24,22.52,No,Closed
+TKT1313,2026-01-22,Software Issue,P3 Medium,24,11.9,No,Closed
+TKT0156,2026-01-23,Login & Access,P4 Low,48,13.71,No,Closed
+TKT0271,2026-01-23,Login & Access,P3 Medium,24,30.2,Yes,Closed
+TKT0441,2026-01-23,Email & Collaboration,P2 High,8,7.01,No,Closed
+TKT0953,2026-01-23,Software Issue,P1 Critical,4,0.87,No,Closed
+TKT1000,2026-01-23,Software Issue,P2 High,8,5.28,No,Closed
+TKT1007,2026-01-23,Network,P3 Medium,24,2.75,No,Closed
+TKT1211,2026-01-23,Login & Access,P3 Medium,24,4.7,No,Closed
+TKT1370,2026-01-23,Network,P1 Critical,4,3.28,No,Closed
+TKT1495,2026-01-23,Network,P2 High,8,8.87,Yes,Closed
+TKT1573,2026-01-23,Login & Access,P2 High,8,8.9,Yes,Closed
+TKT1800,2026-01-23,Software Issue,P3 Medium,24,25.51,Yes,Closed
+TKT1835,2026-01-23,Network,P1 Critical,4,,No,Open
+TKT0041,2026-01-24,Login & Access,P3 Medium,24,,No,Open
+TKT0046,2026-01-24,Login & Access,P2 High,8,,No,Open
+TKT0312,2026-01-24,Login & Access,P4 Low,48,56.82,Yes,Closed
+TKT0553,2026-01-24,Software Issue,P3 Medium,24,11.18,No,Closed
+TKT0620,2026-01-24,Software Issue,P4 Low,48,32.29,No,Closed
+TKT0679,2026-01-24,Network,P3 Medium,24,12.16,No,Closed
+TKT0768,2026-01-24,Software Issue,P2 High,8,8.82,Yes,Closed
+TKT0783,2026-01-24,Hardware,P2 High,8,3.76,No,Closed
+TKT1003,2026-01-24,Software Issue,P2 High,8,8.6,Yes,Closed
+TKT1570,2026-01-24,Login & Access,P3 Medium,24,17.02,No,Closed
+TKT1622,2026-01-24,Hardware,P4 Low,48,4.06,No,Closed
+TKT1785,2026-01-24,Hardware,P1 Critical,4,4.51,Yes,Closed
+TKT0123,2026-01-25,Login & Access,P2 High,8,16.26,Yes,Closed
+TKT0299,2026-01-25,Network,P1 Critical,4,4.22,Yes,Closed
+TKT0450,2026-01-25,Network,P3 Medium,24,13.33,No,Closed
+TKT0515,2026-01-25,Network,P2 High,8,2.33,No,Closed
+TKT0655,2026-01-25,Network,P4 Low,48,15.11,No,Closed
+TKT0869,2026-01-25,Software Issue,P3 Medium,24,12.68,No,Closed
+TKT0926,2026-01-25,Email & Collaboration,P2 High,8,10.68,Yes,Closed
+TKT1029,2026-01-25,Software Issue,P3 Medium,24,27.81,Yes,Closed
+TKT1081,2026-01-25,Software Issue,P1 Critical,4,,No,Open
+TKT1116,2026-01-25,Login & Access,P2 High,8,5.73,No,Closed
+TKT1300,2026-01-25,Software Issue,P3 Medium,24,10.49,No,Closed
+TKT1732,2026-01-25,Email & Collaboration,P2 High,8,1.02,No,Closed
+TKT1803,2026-01-25,Login & Access,P3 Medium,24,36.18,Yes,Closed
+TKT0223,2026-01-26,Login & Access,P3 Medium,24,22.63,No,Closed
+TKT0259,2026-01-26,Network,P2 High,8,0.5,No,Closed
+TKT0632,2026-01-26,Network,P4 Low,48,48.43,Yes,Closed
+TKT0705,2026-01-26,Email & Collaboration,P4 Low,48,44.79,No,Closed
+TKT0712,2026-01-26,Login & Access,P3 Medium,24,1.4,No,Closed
+TKT0718,2026-01-26,Hardware,P3 Medium,24,9.01,No,Closed
+TKT0881,2026-01-26,Network,P3 Medium,24,32.75,Yes,Closed
+TKT0918,2026-01-26,Login & Access,P2 High,8,6.49,No,Closed
+TKT1500,2026-01-26,Hardware,P2 High,8,,No,Open
+TKT0178,2026-01-27,Network,P2 High,8,9.05,Yes,Closed
+TKT0416,2026-01-27,Software Issue,P1 Critical,4,3.81,No,Closed
+TKT0899,2026-01-27,Software Issue,P1 Critical,4,4.1,Yes,Closed
+TKT1076,2026-01-27,Login & Access,P3 Medium,24,29.86,Yes,Closed
+TKT1093,2026-01-27,Email & Collaboration,P2 High,8,5.45,No,Closed
+TKT1140,2026-01-27,Login & Access,P2 High,8,4.67,No,Closed
+TKT1647,2026-01-27,Email & Collaboration,P2 High,8,6.76,No,Closed
+TKT1716,2026-01-27,Email & Collaboration,P4 Low,48,28.79,No,Closed
+TKT0279,2026-01-28,Login & Access,P3 Medium,24,23.9,No,Closed
+TKT0407,2026-01-28,Login & Access,P1 Critical,4,2.95,No,Closed
+TKT0719,2026-01-28,Software Issue,P2 High,8,10.62,Yes,Closed
+TKT0745,2026-01-28,Login & Access,P3 Medium,24,23.68,No,Closed
+TKT1038,2026-01-28,Software Issue,P2 High,8,11.89,Yes,Closed
+TKT1142,2026-01-28,Software Issue,P4 Low,48,64.82,Yes,Closed
+TKT1221,2026-01-28,Login & Access,P3 Medium,24,25.22,Yes,Closed
+TKT1517,2026-01-28,Login & Access,P3 Medium,24,27.46,Yes,Closed
+TKT1741,2026-01-28,Hardware,P4 Low,48,44.21,No,Closed
+TKT1748,2026-01-28,Software Issue,P3 Medium,24,21.01,No,Closed
+TKT1926,2026-01-28,Email & Collaboration,P2 High,8,4.38,No,Closed
+TKT1945,2026-01-28,Hardware,P4 Low,48,10.89,No,Closed
+TKT1961,2026-01-28,Email & Collaboration,P3 Medium,24,34.43,Yes,Closed
+TKT1994,2026-01-28,Login & Access,P3 Medium,24,10.12,No,Closed
+TKT0039,2026-01-29,Network,P4 Low,48,26.76,No,Closed
+TKT0066,2026-01-29,Software Issue,P2 High,8,9.6,Yes,Closed
+TKT0295,2026-01-29,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT0447,2026-01-29,Network,P3 Medium,24,40.67,Yes,Closed
+TKT0492,2026-01-29,Hardware,P1 Critical,4,1.63,No,Closed
+TKT0601,2026-01-29,Software Issue,P1 Critical,4,3.24,No,Closed
+TKT0794,2026-01-29,Software Issue,P3 Medium,24,8.82,No,Closed
+TKT0891,2026-01-29,Network,P3 Medium,24,18.05,No,Closed
+TKT0894,2026-01-29,Software Issue,P2 High,8,8.81,Yes,Closed
+TKT1077,2026-01-29,Login & Access,P2 High,8,0.5,No,Closed
+TKT1119,2026-01-29,Software Issue,P2 High,8,0.5,No,Closed
+TKT1358,2026-01-29,Network,P2 High,8,7.48,No,Closed
+TKT1359,2026-01-29,Hardware,P3 Medium,24,20.61,No,Closed
+TKT1614,2026-01-29,Login & Access,P3 Medium,24,20.13,No,Closed
+TKT0077,2026-01-30,Login & Access,P2 High,8,0.5,No,Closed
+TKT0105,2026-01-30,Login & Access,P4 Low,48,28.18,No,Closed
+TKT0160,2026-01-30,Hardware,P3 Medium,24,22.11,No,Closed
+TKT0168,2026-01-30,Network,P3 Medium,24,23.58,No,Closed
+TKT0296,2026-01-30,Software Issue,P2 High,8,6.79,No,Closed
+TKT0371,2026-01-30,Hardware,P3 Medium,24,19.33,No,Closed
+TKT0400,2026-01-30,Email & Collaboration,P2 High,8,6.85,No,Closed
+TKT0459,2026-01-30,Email & Collaboration,P3 Medium,24,16.11,No,Closed
+TKT0599,2026-01-30,Hardware,P2 High,8,6.58,No,Closed
+TKT0648,2026-01-30,Software Issue,P2 High,8,4.57,No,Closed
+TKT0856,2026-01-30,Login & Access,P3 Medium,24,6.9,No,Closed
+TKT0970,2026-01-30,Software Issue,P2 High,8,6.14,No,Closed
+TKT1020,2026-01-30,Login & Access,P2 High,8,9.62,Yes,Closed
+TKT1125,2026-01-30,Login & Access,P2 High,8,,Yes,Open
+TKT1220,2026-01-30,Software Issue,P2 High,8,10.48,Yes,Closed
+TKT1328,2026-01-30,Email & Collaboration,P2 High,8,5.56,No,Closed
+TKT1559,2026-01-30,Network,P1 Critical,4,2.94,No,Closed
+TKT1788,2026-01-30,Network,P2 High,8,,No,Open
+TKT1793,2026-01-30,Email & Collaboration,P3 Medium,24,37.16,Yes,Closed
+TKT0013,2026-01-31,Hardware,P4 Low,48,31.56,No,Closed
+TKT0043,2026-01-31,Email & Collaboration,P2 High,8,12.25,Yes,Closed
+TKT0488,2026-01-31,Login & Access,P4 Low,48,44.38,No,Closed
+TKT0533,2026-01-31,Login & Access,P3 Medium,24,15.47,No,Closed
+TKT0561,2026-01-31,Software Issue,P2 High,8,8.2,Yes,Closed
+TKT0728,2026-01-31,Software Issue,P4 Low,48,,No,Open
+TKT0751,2026-01-31,Email & Collaboration,P1 Critical,4,4.76,Yes,Closed
+TKT1092,2026-01-31,Software Issue,P1 Critical,4,0.93,No,Closed
+TKT1266,2026-01-31,Login & Access,P3 Medium,24,11.27,No,Closed
+TKT1304,2026-01-31,Software Issue,P4 Low,48,11.38,No,Closed
+TKT1434,2026-01-31,Software Issue,P3 Medium,24,23.95,No,Closed
+TKT1478,2026-01-31,Login & Access,P2 High,8,7.81,No,Closed
+TKT1639,2026-01-31,Login & Access,P3 Medium,24,27.42,Yes,Closed
+TKT1786,2026-01-31,Software Issue,P4 Low,48,26.55,No,Closed
+TKT1863,2026-01-31,Login & Access,P3 Medium,24,27.45,Yes,Closed
+TKT0060,2026-02-01,Email & Collaboration,P3 Medium,24,0.5,No,Closed
+TKT0586,2026-02-01,Network,P3 Medium,24,22.84,No,Closed
+TKT0614,2026-02-01,Network,P3 Medium,24,13.22,No,Closed
+TKT0793,2026-02-01,Email & Collaboration,P2 High,8,3.4,No,Closed
+TKT1195,2026-02-01,Login & Access,P1 Critical,4,4.33,Yes,Closed
+TKT1613,2026-02-01,Login & Access,P3 Medium,24,0.5,No,Closed
+TKT1905,2026-02-01,Network,P3 Medium,24,3.77,No,Closed
+TKT0081,2026-02-02,Login & Access,P3 Medium,24,31.7,Yes,Closed
+TKT0452,2026-02-02,Software Issue,P3 Medium,24,18.2,No,Closed
+TKT0453,2026-02-02,Hardware,P3 Medium,24,11.86,No,Closed
+TKT0672,2026-02-02,Login & Access,P3 Medium,24,28.49,Yes,Closed
+TKT0929,2026-02-02,Network,P3 Medium,24,5.13,No,Closed
+TKT1115,2026-02-02,Network,P4 Low,48,27.52,No,Closed
+TKT1379,2026-02-02,Hardware,P1 Critical,4,4.66,Yes,Closed
+TKT1390,2026-02-02,Email & Collaboration,P4 Low,48,0.5,No,Closed
+TKT1533,2026-02-02,Software Issue,P2 High,8,10.16,Yes,Closed
+TKT0002,2026-02-03,Hardware,P2 High,8,4.79,No,Closed
+TKT0085,2026-02-03,Hardware,P2 High,8,1.93,No,Closed
+TKT0499,2026-02-03,Email & Collaboration,P2 High,8,,Yes,Open
+TKT0544,2026-02-03,Login & Access,P3 Medium,24,23.22,No,Closed
+TKT0731,2026-02-03,Login & Access,P3 Medium,24,12.61,No,Closed
+TKT1207,2026-02-03,Software Issue,P3 Medium,24,17.75,No,Closed
+TKT1288,2026-02-03,Email & Collaboration,P3 Medium,24,5.19,No,Closed
+TKT1831,2026-02-03,Network,P3 Medium,24,30.54,Yes,Closed
+TKT1843,2026-02-03,Login & Access,P3 Medium,24,13.64,No,Closed
+TKT0274,2026-02-04,Email & Collaboration,P3 Medium,24,12.52,No,Closed
+TKT0693,2026-02-04,Email & Collaboration,P4 Low,48,49.61,Yes,Closed
+TKT0734,2026-02-04,Network,P4 Low,48,29.73,No,Closed
+TKT0938,2026-02-04,Hardware,P4 Low,48,44.39,No,Closed
+TKT1051,2026-02-04,Login & Access,P2 High,8,5.88,No,Closed
+TKT1082,2026-02-04,Network,P1 Critical,4,1.18,No,Closed
+TKT1250,2026-02-04,Hardware,P3 Medium,24,16.14,No,Closed
+TKT1637,2026-02-04,Software Issue,P3 Medium,24,14.68,No,Closed
+TKT1704,2026-02-04,Email & Collaboration,P2 High,8,4.33,No,Closed
+TKT1882,2026-02-04,Hardware,P3 Medium,24,24.66,Yes,Closed
+TKT0414,2026-02-05,Hardware,P3 Medium,24,20.66,No,Closed
+TKT0565,2026-02-05,Email & Collaboration,P1 Critical,4,5.12,Yes,Closed
+TKT0649,2026-02-05,Network,P1 Critical,4,4.6,Yes,Closed
+TKT0746,2026-02-05,Software Issue,P4 Low,48,53.89,Yes,Closed
+TKT0759,2026-02-05,Software Issue,P3 Medium,24,31.04,Yes,Closed
+TKT0911,2026-02-05,Network,P4 Low,48,52.64,Yes,Closed
+TKT1422,2026-02-05,Login & Access,P3 Medium,24,15.33,No,Closed
+TKT1549,2026-02-05,Email & Collaboration,P2 High,8,5.2,No,Closed
+TKT1661,2026-02-05,Network,P3 Medium,24,24.35,Yes,Closed
+TKT0093,2026-02-06,Network,P2 High,8,6.26,No,Closed
+TKT0292,2026-02-06,Software Issue,P3 Medium,24,34.27,Yes,Closed
+TKT0294,2026-02-06,Network,P3 Medium,24,14.41,No,Closed
+TKT0373,2026-02-06,Email & Collaboration,P4 Low,48,55.19,Yes,Closed
+TKT0556,2026-02-06,Software Issue,P4 Low,48,,No,Open
+TKT0568,2026-02-06,Hardware,P2 High,8,4.18,No,Closed
+TKT1094,2026-02-06,Login & Access,P2 High,8,4.48,No,Closed
+TKT1160,2026-02-06,Login & Access,P2 High,8,5.05,No,Closed
+TKT1223,2026-02-06,Network,P3 Medium,24,,No,Open
+TKT1316,2026-02-06,Software Issue,P2 High,8,2.98,No,Closed
+TKT1530,2026-02-06,Network,P4 Low,48,42.16,No,Closed
+TKT1619,2026-02-06,Email & Collaboration,P2 High,8,7.39,No,Closed
+TKT1629,2026-02-06,Network,P1 Critical,4,2.56,No,Closed
+TKT1653,2026-02-06,Hardware,P3 Medium,24,,No,Open
+TKT1656,2026-02-06,Email & Collaboration,P3 Medium,24,15.65,No,Closed
+TKT1811,2026-02-06,Email & Collaboration,P2 High,8,0.5,No,Closed
+TKT1865,2026-02-06,Email & Collaboration,P3 Medium,24,,No,Open
+TKT1997,2026-02-06,Network,P1 Critical,4,0.78,No,Closed
+TKT0037,2026-02-07,Software Issue,P2 High,8,5.1,No,Closed
+TKT0398,2026-02-07,Login & Access,P2 High,8,7.4,No,Closed
+TKT0569,2026-02-07,Network,P3 Medium,24,27.09,Yes,Closed
+TKT0687,2026-02-07,Email & Collaboration,P2 High,8,2.54,No,Closed
+TKT0721,2026-02-07,Software Issue,P1 Critical,4,0.78,No,Closed
+TKT0771,2026-02-07,Hardware,P3 Medium,24,15.92,No,Closed
+TKT1257,2026-02-07,Software Issue,P2 High,8,10.52,Yes,Closed
+TKT1343,2026-02-07,Network,P1 Critical,4,4.78,Yes,Closed
+TKT1391,2026-02-07,Hardware,P3 Medium,24,26.06,Yes,Closed
+TKT1734,2026-02-07,Network,P4 Low,48,43.06,No,Closed
+TKT1744,2026-02-07,Login & Access,P4 Low,48,24.11,No,Closed
+TKT1764,2026-02-07,Software Issue,P4 Low,48,14.76,No,Closed
+TKT1952,2026-02-07,Hardware,P2 High,8,4.74,No,Closed
+TKT0246,2026-02-08,Network,P3 Medium,24,5.68,No,Closed
+TKT0766,2026-02-08,Network,P1 Critical,4,3.81,No,Closed
+TKT1320,2026-02-08,Hardware,P2 High,8,10.01,Yes,Closed
+TKT1581,2026-02-08,Email & Collaboration,P3 Medium,24,13.48,No,Closed
+TKT1595,2026-02-08,Network,P4 Low,48,15.2,No,Closed
+TKT1602,2026-02-08,Software Issue,P2 High,8,3.24,No,Closed
+TKT1605,2026-02-08,Login & Access,P4 Low,48,37.59,No,Closed
+TKT1623,2026-02-08,Software Issue,P3 Medium,24,24.99,Yes,Closed
+TKT1713,2026-02-08,Software Issue,P4 Low,48,29.33,No,Closed
+TKT1925,2026-02-08,Network,P4 Low,48,71.11,Yes,Closed
+TKT0138,2026-02-09,Hardware,P3 Medium,24,15.22,No,Closed
+TKT0421,2026-02-09,Software Issue,P2 High,8,10.36,Yes,Closed
+TKT0479,2026-02-09,Hardware,P3 Medium,24,18.54,No,Closed
+TKT0571,2026-02-09,Login & Access,P2 High,8,1.18,No,Closed
+TKT0668,2026-02-09,Software Issue,P3 Medium,24,9.18,No,Closed
+TKT0931,2026-02-09,Network,P1 Critical,4,3.73,No,Closed
+TKT0962,2026-02-09,Network,P3 Medium,24,15.05,No,Closed
+TKT1066,2026-02-09,Login & Access,P2 High,8,,No,Open
+TKT1133,2026-02-09,Login & Access,P2 High,8,2.8,No,Closed
+TKT1683,2026-02-09,Network,P3 Medium,24,23.15,No,Closed
+TKT1706,2026-02-09,Login & Access,P3 Medium,24,25.84,Yes,Closed
+TKT0522,2026-02-10,Network,P3 Medium,24,19.64,No,Closed
+TKT0742,2026-02-10,Email & Collaboration,P3 Medium,24,41.65,Yes,Closed
+TKT0757,2026-02-10,Login & Access,P3 Medium,24,,No,Open
+TKT0761,2026-02-10,Login & Access,P3 Medium,24,21.47,No,Closed
+TKT0773,2026-02-10,Login & Access,P4 Low,48,62.46,Yes,Closed
+TKT0974,2026-02-10,Software Issue,P3 Medium,24,13.53,No,Closed
+TKT1058,2026-02-10,Software Issue,P3 Medium,24,20.82,No,Closed
+TKT1387,2026-02-10,Login & Access,P3 Medium,24,14.18,No,Closed
+TKT1509,2026-02-10,Login & Access,P2 High,8,5.74,No,Closed
+TKT1591,2026-02-10,Network,P2 High,8,2.03,No,Closed
+TKT1944,2026-02-10,Network,P3 Medium,24,32.44,Yes,Closed
+TKT0162,2026-02-11,Hardware,P1 Critical,4,2.49,No,Closed
+TKT0218,2026-02-11,Hardware,P3 Medium,24,13.59,No,Closed
+TKT0496,2026-02-11,Software Issue,P2 High,8,9.82,Yes,Closed
+TKT0502,2026-02-11,Software Issue,P3 Medium,24,37.8,Yes,Closed
+TKT1053,2026-02-11,Email & Collaboration,P2 High,8,7.12,No,Closed
+TKT1360,2026-02-11,Software Issue,P3 Medium,24,15.01,No,Closed
+TKT1423,2026-02-11,Software Issue,P1 Critical,4,4.17,Yes,Closed
+TKT1547,2026-02-11,Hardware,P4 Low,48,79.01,Yes,Closed
+TKT1751,2026-02-11,Software Issue,P2 High,8,7.28,No,Closed
+TKT1964,2026-02-11,Software Issue,P3 Medium,24,4.52,No,Closed
+TKT0021,2026-02-12,Email & Collaboration,P3 Medium,24,6.49,No,Closed
+TKT0199,2026-02-12,Login & Access,P4 Low,48,44.22,No,Closed
+TKT0408,2026-02-12,Hardware,P2 High,8,3.26,No,Closed
+TKT0411,2026-02-12,Login & Access,P4 Low,48,22.71,No,Closed
+TKT0494,2026-02-12,Network,P3 Medium,24,7.12,No,Closed
+TKT0626,2026-02-12,Software Issue,P3 Medium,24,10.71,No,Closed
+TKT0848,2026-02-12,Software Issue,P3 Medium,24,34.77,Yes,Closed
+TKT1101,2026-02-12,Software Issue,P3 Medium,24,26.63,Yes,Closed
+TKT1233,2026-02-12,Software Issue,P3 Medium,24,16.73,No,Closed
+TKT1264,2026-02-12,Hardware,P2 High,8,7.27,No,Closed
+TKT1451,2026-02-12,Login & Access,P3 Medium,24,,No,Open
+TKT1471,2026-02-12,Network,P4 Low,48,36.76,No,Closed
+TKT1618,2026-02-12,Network,P4 Low,48,26.58,No,Closed
+TKT1674,2026-02-12,Login & Access,P1 Critical,4,2.64,No,Closed
+TKT1794,2026-02-12,Login & Access,P4 Low,48,20.97,No,Closed
+TKT0059,2026-02-13,Login & Access,P4 Low,48,30.23,No,Closed
+TKT0242,2026-02-13,Hardware,P2 High,8,4.77,No,Closed
+TKT0328,2026-02-13,Email & Collaboration,P1 Critical,4,2.27,No,Closed
+TKT0781,2026-02-13,Login & Access,P4 Low,48,0.5,No,Closed
+TKT0833,2026-02-13,Email & Collaboration,P2 High,8,7.94,No,Closed
+TKT1117,2026-02-13,Software Issue,P2 High,8,10.76,Yes,Closed
+TKT1249,2026-02-13,Login & Access,P2 High,8,8.43,Yes,Closed
+TKT1405,2026-02-13,Software Issue,P3 Medium,24,16.04,No,Closed
+TKT1649,2026-02-13,Login & Access,P2 High,8,7.38,No,Closed
+TKT1949,2026-02-13,Login & Access,P3 Medium,24,21.88,No,Closed
+TKT0240,2026-02-14,Hardware,P4 Low,48,38.22,No,Closed
+TKT0261,2026-02-14,Login & Access,P2 High,8,7.4,No,Closed
+TKT0445,2026-02-14,Software Issue,P2 High,8,6.8,No,Closed
+TKT0466,2026-02-14,Email & Collaboration,P4 Low,48,28.36,No,Closed
+TKT0625,2026-02-14,Hardware,P4 Low,48,,No,Open
+TKT0778,2026-02-14,Network,P4 Low,48,29.08,No,Closed
+TKT1143,2026-02-14,Hardware,P1 Critical,4,1.92,No,Closed
+TKT1258,2026-02-14,Login & Access,P2 High,8,6.4,No,Closed
+TKT1996,2026-02-14,Login & Access,P2 High,8,6.18,No,Closed
+TKT0009,2026-02-15,Software Issue,P3 Medium,24,5.02,No,Closed
+TKT0129,2026-02-15,Software Issue,P1 Critical,4,3.88,No,Closed
+TKT0155,2026-02-15,Network,P3 Medium,24,3.06,No,Closed
+TKT0666,2026-02-15,Software Issue,P2 High,8,,No,Open
+TKT0667,2026-02-15,Login & Access,P2 High,8,11.97,Yes,Closed
+TKT0692,2026-02-15,Email & Collaboration,P3 Medium,24,39.4,Yes,Closed
+TKT0801,2026-02-15,Software Issue,P2 High,8,10.58,Yes,Closed
+TKT1270,2026-02-15,Software Issue,P2 High,8,0.5,No,Closed
+TKT1875,2026-02-15,Hardware,P3 Medium,24,18.31,No,Closed
+TKT0152,2026-02-16,Software Issue,P3 Medium,24,28.51,Yes,Closed
+TKT0427,2026-02-16,Software Issue,P1 Critical,4,1.59,No,Closed
+TKT0873,2026-02-16,Software Issue,P3 Medium,24,17.02,No,Closed
+TKT1052,2026-02-16,Hardware,P2 High,8,2.13,No,Closed
+TKT1235,2026-02-16,Login & Access,P2 High,8,8.51,Yes,Closed
+TKT1365,2026-02-16,Email & Collaboration,P1 Critical,4,0.5,No,Closed
+TKT1491,2026-02-16,Hardware,P3 Medium,24,3.65,No,Closed
+TKT1503,2026-02-16,Hardware,P1 Critical,4,2.34,No,Closed
+TKT1658,2026-02-16,Network,P3 Medium,24,4.61,No,Closed
+TKT1757,2026-02-16,Network,P1 Critical,4,3.79,No,Closed
+TKT0341,2026-02-17,Hardware,P3 Medium,24,13.37,No,Closed
+TKT0370,2026-02-17,Software Issue,P1 Critical,4,5.82,Yes,Closed
+TKT0582,2026-02-17,Login & Access,P1 Critical,4,,No,Open
+TKT0607,2026-02-17,Login & Access,P3 Medium,24,25.57,Yes,Closed
+TKT0816,2026-02-17,Network,P2 High,8,14.24,Yes,Closed
+TKT1378,2026-02-17,Software Issue,P4 Low,48,,No,Open
+TKT1765,2026-02-17,Email & Collaboration,P3 Medium,24,24.67,Yes,Closed
+TKT0056,2026-02-18,Software Issue,P3 Medium,24,12.23,No,Closed
+TKT0222,2026-02-18,Network,P3 Medium,24,12.76,No,Closed
+TKT0752,2026-02-18,Network,P3 Medium,24,15.23,No,Closed
+TKT0901,2026-02-18,Software Issue,P2 High,8,12.37,Yes,Closed
+TKT0993,2026-02-18,Software Issue,P2 High,8,0.5,No,Closed
+TKT1236,2026-02-18,Software Issue,P2 High,8,14.01,Yes,Closed
+TKT1650,2026-02-18,Software Issue,P2 High,8,7.11,No,Closed
+TKT1789,2026-02-18,Software Issue,P2 High,8,5.89,No,Closed
+TKT1948,2026-02-18,Network,P2 High,8,5.97,No,Closed
+TKT0146,2026-02-19,Login & Access,P3 Medium,24,14.4,No,Closed
+TKT0433,2026-02-19,Hardware,P4 Low,48,43.23,No,Closed
+TKT0580,2026-02-19,Email & Collaboration,P4 Low,48,10.55,No,Closed
+TKT0639,2026-02-19,Login & Access,P2 High,8,5.49,No,Closed
+TKT0870,2026-02-19,Software Issue,P2 High,8,7.18,No,Closed
+TKT0898,2026-02-19,Software Issue,P2 High,8,10.99,Yes,Closed
+TKT1191,2026-02-19,Hardware,P3 Medium,24,47.65,Yes,Closed
+TKT0352,2026-02-20,Hardware,P2 High,8,0.5,No,Closed
+TKT0552,2026-02-20,Login & Access,P4 Low,48,33.33,No,Closed
+TKT0676,2026-02-20,Network,P3 Medium,24,13.23,No,Closed
+TKT0707,2026-02-20,Login & Access,P1 Critical,4,6.96,Yes,Closed
+TKT0837,2026-02-20,Login & Access,P4 Low,48,9.09,No,Closed
+TKT0892,2026-02-20,Network,P3 Medium,24,5.63,No,Closed
+TKT0969,2026-02-20,Network,P3 Medium,24,,No,Open
+TKT1222,2026-02-20,Email & Collaboration,P2 High,8,0.5,No,Closed
+TKT1429,2026-02-20,Software Issue,P2 High,8,8.98,Yes,Closed
+TKT1449,2026-02-20,Software Issue,P2 High,8,11.44,Yes,Closed
+TKT0101,2026-02-21,Email & Collaboration,P3 Medium,24,46.1,Yes,Closed
+TKT0361,2026-02-21,Email & Collaboration,P3 Medium,24,12.27,No,Closed
+TKT0872,2026-02-21,Hardware,P3 Medium,24,24.97,Yes,Closed
+TKT0961,2026-02-21,Software Issue,P4 Low,48,39.85,No,Closed
+TKT0971,2026-02-21,Software Issue,P3 Medium,24,21.87,No,Closed
+TKT1234,2026-02-21,Software Issue,P4 Low,48,2.93,No,Closed
+TKT1336,2026-02-21,Hardware,P1 Critical,4,2.01,No,Closed
+TKT1631,2026-02-21,Hardware,P2 High,8,2.72,No,Closed
+TKT1792,2026-02-21,Hardware,P3 Medium,24,6.65,No,Closed
+TKT1832,2026-02-21,Network,P2 High,8,10.6,Yes,Closed
+TKT1909,2026-02-21,Email & Collaboration,P3 Medium,24,17.27,No,Closed
+TKT0005,2026-02-22,Hardware,P3 Medium,24,,No,Open
+TKT0332,2026-02-22,Network,P4 Low,48,,No,Open
+TKT0859,2026-02-22,Network,P2 High,8,0.5,No,Closed
+TKT0890,2026-02-22,Email & Collaboration,P2 High,8,7.32,No,Closed
+TKT1364,2026-02-22,Network,P2 High,8,7.16,No,Closed
+TKT1425,2026-02-22,Email & Collaboration,P3 Medium,24,17.11,No,Closed
+TKT1447,2026-02-22,Login & Access,P2 High,8,8.81,Yes,Closed
+TKT1685,2026-02-22,Software Issue,P4 Low,48,38.65,No,Closed
+TKT1836,2026-02-22,Network,P4 Low,48,35.5,No,Closed
+TKT1850,2026-02-22,Network,P2 High,8,8.97,Yes,Closed
+TKT0051,2026-02-23,Hardware,P3 Medium,24,20.48,No,Closed
+TKT0159,2026-02-23,Software Issue,P2 High,8,4.03,No,Closed
+TKT0406,2026-02-23,Network,P3 Medium,24,19.28,No,Closed
+TKT0451,2026-02-23,Login & Access,P2 High,8,9.78,Yes,Closed
+TKT0507,2026-02-23,Login & Access,P3 Medium,24,0.73,No,Closed
+TKT0519,2026-02-23,Software Issue,P4 Low,48,4.15,No,Closed
+TKT0821,2026-02-23,Email & Collaboration,P2 High,8,6.13,No,Closed
+TKT0842,2026-02-23,Software Issue,P3 Medium,24,10.18,No,Closed
+TKT1228,2026-02-23,Software Issue,P2 High,8,6.4,No,Closed
+TKT1431,2026-02-23,Hardware,P3 Medium,24,15.78,No,Closed
+TKT1969,2026-02-23,Hardware,P2 High,8,0.5,No,Closed
+TKT0210,2026-02-24,Login & Access,P3 Medium,24,15.0,No,Closed
+TKT0583,2026-02-24,Software Issue,P2 High,8,6.88,No,Closed
+TKT0741,2026-02-24,Software Issue,P2 High,8,0.5,No,Closed
+TKT0758,2026-02-24,Network,P4 Low,48,46.01,No,Closed
+TKT0791,2026-02-24,Login & Access,P4 Low,48,0.5,No,Closed
+TKT0832,2026-02-24,Email & Collaboration,P2 High,8,7.76,No,Closed
+TKT1380,2026-02-24,Login & Access,P4 Low,48,9.52,No,Closed
+TKT1513,2026-02-24,Software Issue,P4 Low,48,40.06,No,Closed
+TKT1609,2026-02-24,Software Issue,P2 High,8,4.6,No,Closed
+TKT1937,2026-02-24,Email & Collaboration,P3 Medium,24,19.03,No,Closed
+TKT0071,2026-02-25,Software Issue,P3 Medium,24,,Yes,Open
+TKT0208,2026-02-25,Software Issue,P2 High,8,,No,Open
+TKT0455,2026-02-25,Network,P2 High,8,3.91,No,Closed
+TKT0935,2026-02-25,Software Issue,P3 Medium,24,30.17,Yes,Closed
+TKT0944,2026-02-25,Login & Access,P3 Medium,24,20.35,No,Closed
+TKT0963,2026-02-25,Software Issue,P4 Low,48,19.46,No,Closed
+TKT1750,2026-02-25,Email & Collaboration,P4 Low,48,0.5,No,Closed
+TKT1966,2026-02-25,Hardware,P4 Low,48,29.89,No,Closed
+TKT0016,2026-02-26,Hardware,P4 Low,48,34.4,No,Closed
+TKT0133,2026-02-26,Software Issue,P4 Low,48,35.98,No,Closed
+TKT0276,2026-02-26,Hardware,P4 Low,48,33.22,No,Closed
+TKT0589,2026-02-26,Login & Access,P3 Medium,24,32.07,Yes,Closed
+TKT0695,2026-02-26,Login & Access,P3 Medium,24,13.63,No,Closed
+TKT0830,2026-02-26,Email & Collaboration,P4 Low,48,43.73,No,Closed
+TKT1037,2026-02-26,Login & Access,P4 Low,48,19.58,No,Closed
+TKT1134,2026-02-26,Login & Access,P4 Low,48,52.46,Yes,Closed
+TKT1151,2026-02-26,Email & Collaboration,P2 High,8,7.17,No,Closed
+TKT1318,2026-02-26,Software Issue,P4 Low,48,32.73,No,Closed
+TKT1522,2026-02-26,Network,P4 Low,48,,No,Open
+TKT1588,2026-02-26,Login & Access,P2 High,8,9.04,Yes,Closed
+TKT1680,2026-02-26,Login & Access,P3 Medium,24,16.1,No,Closed
+TKT1809,2026-02-26,Hardware,P2 High,8,11.25,Yes,Closed
+TKT1963,2026-02-26,Login & Access,P2 High,8,9.63,Yes,Closed
+TKT1965,2026-02-26,Email & Collaboration,P3 Medium,24,15.64,No,Closed
+TKT0032,2026-02-27,Email & Collaboration,P4 Low,48,27.38,No,Closed
+TKT0122,2026-02-27,Network,P3 Medium,24,8.67,No,Closed
+TKT0280,2026-02-27,Hardware,P4 Low,48,33.84,No,Closed
+TKT0500,2026-02-27,Login & Access,P1 Critical,4,3.56,No,Closed
+TKT1362,2026-02-27,Login & Access,P1 Critical,4,1.92,No,Closed
+TKT1577,2026-02-27,Network,P3 Medium,24,28.96,Yes,Closed
+TKT1810,2026-02-27,Login & Access,P3 Medium,24,25.1,Yes,Closed
+TKT0099,2026-02-28,Email & Collaboration,P2 High,8,12.75,Yes,Closed
+TKT0476,2026-02-28,Software Issue,P2 High,8,13.8,Yes,Closed
+TKT0520,2026-02-28,Software Issue,P2 High,8,8.01,Yes,Closed
+TKT0846,2026-02-28,Network,P4 Low,48,37.64,No,Closed
+TKT0919,2026-02-28,Login & Access,P3 Medium,24,11.35,No,Closed
+TKT1105,2026-02-28,Software Issue,P4 Low,48,15.75,No,Closed
+TKT1123,2026-02-28,Hardware,P3 Medium,24,9.81,No,Closed
+TKT1506,2026-02-28,Network,P3 Medium,24,15.6,No,Closed
+TKT1640,2026-02-28,Login & Access,P4 Low,48,0.5,No,Closed
+TKT1660,2026-02-28,Network,P2 High,8,7.92,No,Closed
+TKT1700,2026-02-28,Network,P3 Medium,24,32.21,Yes,Closed
+TKT1724,2026-02-28,Software Issue,P1 Critical,4,3.33,No,Closed
+TKT1784,2026-02-28,Hardware,P2 High,8,8.17,Yes,Closed
+TKT0196,2026-03-01,Network,P2 High,8,9.97,Yes,Closed
+TKT0980,2026-03-01,Login & Access,P2 High,8,7.43,No,Closed
+TKT1059,2026-03-01,Software Issue,P3 Medium,24,10.19,No,Closed
+TKT1335,2026-03-01,Network,P3 Medium,24,8.71,No,Closed
+TKT1341,2026-03-01,Hardware,P2 High,8,7.76,No,Closed
+TKT1394,2026-03-01,Software Issue,P2 High,8,10.31,Yes,Closed
+TKT1667,2026-03-01,Software Issue,P1 Critical,4,0.5,No,Closed
+TKT1707,2026-03-01,Network,P3 Medium,24,28.03,Yes,Closed
+TKT1935,2026-03-01,Login & Access,P4 Low,48,0.5,No,Closed
+TKT0027,2026-03-02,Email & Collaboration,P4 Low,48,45.07,No,Closed
+TKT0163,2026-03-02,Software Issue,P2 High,8,4.27,No,Closed
+TKT0165,2026-03-02,Hardware,P3 Medium,24,17.14,No,Closed
+TKT0430,2026-03-02,Software Issue,P3 Medium,24,21.28,No,Closed
+TKT0765,2026-03-02,Login & Access,P2 High,8,1.82,No,Closed
+TKT0779,2026-03-02,Network,P2 High,8,6.43,No,Closed
+TKT0787,2026-03-02,Software Issue,P2 High,8,6.35,No,Closed
+TKT1083,2026-03-02,Network,P3 Medium,24,31.26,Yes,Closed
+TKT1231,2026-03-02,Email & Collaboration,P4 Low,48,29.26,No,Closed
+TKT1508,2026-03-02,Login & Access,P3 Medium,24,14.95,No,Closed
+TKT1621,2026-03-02,Software Issue,P3 Medium,24,9.48,No,Closed
+TKT1625,2026-03-02,Login & Access,P2 High,8,4.75,No,Closed
+TKT1626,2026-03-02,Network,P4 Low,48,60.8,Yes,Closed
+TKT1662,2026-03-02,Login & Access,P2 High,8,11.04,Yes,Closed
+TKT1692,2026-03-02,Hardware,P4 Low,48,33.83,No,Closed
+TKT0417,2026-03-03,Network,P2 High,8,2.34,No,Closed
+TKT0501,2026-03-03,Software Issue,P2 High,8,8.95,Yes,Closed
+TKT0602,2026-03-03,Hardware,P3 Medium,24,5.18,No,Closed
+TKT0760,2026-03-03,Email & Collaboration,P3 Medium,24,40.33,Yes,Closed
+TKT0886,2026-03-03,Network,P3 Medium,24,30.2,Yes,Closed
+TKT1004,2026-03-03,Login & Access,P3 Medium,24,27.68,Yes,Closed
+TKT1100,2026-03-03,Hardware,P4 Low,48,32.2,No,Closed
+TKT1102,2026-03-03,Software Issue,P3 Medium,24,33.76,Yes,Closed
+TKT1553,2026-03-03,Login & Access,P3 Medium,24,19.04,No,Closed
+TKT1612,2026-03-03,Software Issue,P4 Low,48,44.53,No,Closed
+TKT1762,2026-03-03,Software Issue,P3 Medium,24,17.02,No,Closed
+TKT1934,2026-03-03,Network,P3 Medium,24,11.74,No,Closed
+TKT1947,2026-03-03,Login & Access,P3 Medium,24,24.93,Yes,Closed
+TKT0463,2026-03-04,Hardware,P3 Medium,24,6.58,No,Closed
+TKT0525,2026-03-04,Hardware,P3 Medium,24,25.54,Yes,Closed
+TKT0645,2026-03-04,Login & Access,P3 Medium,24,31.56,Yes,Closed
+TKT0986,2026-03-04,Software Issue,P3 Medium,24,10.58,No,Closed
+TKT1108,2026-03-04,Software Issue,P4 Low,48,0.5,No,Closed
+TKT1182,2026-03-04,Login & Access,P4 Low,48,7.71,No,Closed
+TKT1450,2026-03-04,Network,P4 Low,48,24.75,No,Closed
+TKT1528,2026-03-04,Network,P2 High,8,5.89,No,Closed
+TKT1743,2026-03-04,Network,P4 Low,48,44.37,No,Closed
+TKT1790,2026-03-04,Software Issue,P2 High,8,3.75,No,Closed
+TKT1869,2026-03-04,Login & Access,P3 Medium,24,9.82,No,Closed
+TKT0188,2026-03-05,Software Issue,P4 Low,48,54.66,Yes,Closed
+TKT0193,2026-03-05,Login & Access,P3 Medium,24,19.71,No,Closed
+TKT0230,2026-03-05,Network,P2 High,8,12.24,Yes,Closed
+TKT0265,2026-03-05,Login & Access,P2 High,8,,No,Open
+TKT0903,2026-03-05,Network,P3 Medium,24,25.07,Yes,Closed
+TKT1014,2026-03-05,Email & Collaboration,P2 High,8,11.49,Yes,Closed
+TKT1044,2026-03-05,Software Issue,P3 Medium,24,,No,Open
+TKT1155,2026-03-05,Network,P2 High,8,5.68,No,Closed
+TKT1377,2026-03-05,Hardware,P2 High,8,6.75,No,Closed
+TKT1646,2026-03-05,Login & Access,P3 Medium,24,14.92,No,Closed
+TKT1690,2026-03-05,Hardware,P4 Low,48,40.79,No,Closed
+TKT0478,2026-03-06,Software Issue,P3 Medium,24,10.16,No,Closed
+TKT1054,2026-03-06,Software Issue,P2 High,8,0.95,No,Closed
+TKT1372,2026-03-06,Software Issue,P2 High,8,11.29,Yes,Closed
+TKT1490,2026-03-06,Login & Access,P3 Medium,24,21.46,No,Closed
+TKT1498,2026-03-06,Hardware,P3 Medium,24,28.56,Yes,Closed
+TKT1703,2026-03-06,Login & Access,P4 Low,48,25.59,No,Closed
+TKT1867,2026-03-06,Software Issue,P3 Medium,24,,No,Open
+TKT0248,2026-03-07,Login & Access,P1 Critical,4,5.04,Yes,Closed
+TKT0503,2026-03-07,Network,P2 High,8,0.5,No,Closed
+TKT0764,2026-03-07,Network,P1 Critical,4,,No,Open
+TKT0767,2026-03-07,Software Issue,P1 Critical,4,3.59,No,Closed
+TKT0839,2026-03-07,Network,P3 Medium,24,8.03,No,Closed
+TKT0983,2026-03-07,Login & Access,P2 High,8,14.67,Yes,Closed
+TKT1216,2026-03-07,Software Issue,P4 Low,48,4.15,No,Closed
+TKT1630,2026-03-07,Software Issue,P3 Medium,24,5.03,No,Closed
+TKT0202,2026-03-08,Email & Collaboration,P2 High,8,10.16,Yes,Closed
+TKT0543,2026-03-08,Network,P1 Critical,4,4.42,Yes,Closed
+TKT0696,2026-03-08,Login & Access,P3 Medium,24,30.26,Yes,Closed
+TKT0795,2026-03-08,Software Issue,P4 Low,48,24.28,No,Closed
+TKT0825,2026-03-08,Hardware,P2 High,8,5.07,No,Closed
+TKT0954,2026-03-08,Software Issue,P4 Low,48,23.23,No,Closed
+TKT1217,2026-03-08,Login & Access,P1 Critical,4,1.14,No,Closed
+TKT1289,2026-03-08,Network,P4 Low,48,45.7,No,Closed
+TKT1596,2026-03-08,Login & Access,P2 High,8,6.28,No,Closed
+TKT1616,2026-03-08,Login & Access,P3 Medium,24,14.3,No,Closed
+TKT1738,2026-03-08,Email & Collaboration,P4 Low,48,43.77,No,Closed
+TKT1979,2026-03-08,Login & Access,P3 Medium,24,1.21,No,Closed
+TKT0982,2026-03-09,Network,P3 Medium,24,,Yes,Open
+TKT1312,2026-03-09,Network,P1 Critical,4,0.9,No,Closed
+TKT1642,2026-03-09,Software Issue,P3 Medium,24,32.14,Yes,Closed
+TKT1719,2026-03-09,Network,P1 Critical,4,1.55,No,Closed
+TKT1821,2026-03-09,Hardware,P4 Low,48,25.93,No,Closed
+TKT1984,2026-03-09,Login & Access,P2 High,8,10.72,Yes,Closed
+TKT0063,2026-03-10,Hardware,P3 Medium,24,37.86,Yes,Closed
+TKT0080,2026-03-10,Software Issue,P1 Critical,4,1.77,No,Closed
+TKT0114,2026-03-10,Network,P3 Medium,24,19.79,No,Closed
+TKT0135,2026-03-10,Login & Access,P4 Low,48,0.5,No,Closed
+TKT0153,2026-03-10,Software Issue,P3 Medium,24,23.87,No,Closed
+TKT0425,2026-03-10,Hardware,P2 High,8,6.55,No,Closed
+TKT0480,2026-03-10,Network,P2 High,8,5.83,No,Closed
+TKT0906,2026-03-10,Software Issue,P3 Medium,24,21.06,No,Closed
+TKT0923,2026-03-10,Software Issue,P2 High,8,,No,Open
+TKT1184,2026-03-10,Software Issue,P3 Medium,24,6.68,No,Closed
+TKT1208,2026-03-10,Software Issue,P3 Medium,24,15.12,No,Closed
+TKT1310,2026-03-10,Hardware,P2 High,8,5.87,No,Closed
+TKT1435,2026-03-10,Software Issue,P3 Medium,24,21.92,No,Closed
+TKT0117,2026-03-11,Login & Access,P4 Low,48,31.9,No,Closed
+TKT0204,2026-03-11,Network,P3 Medium,24,14.97,No,Closed
+TKT0277,2026-03-11,Software Issue,P3 Medium,24,6.17,No,Closed
+TKT0368,2026-03-11,Network,P3 Medium,24,6.97,No,Closed
+TKT0436,2026-03-11,Email & Collaboration,P3 Medium,24,19.61,No,Closed
+TKT0640,2026-03-11,Login & Access,P2 High,8,1.97,No,Closed
+TKT0704,2026-03-11,Network,P2 High,8,6.05,No,Closed
+TKT0711,2026-03-11,Software Issue,P1 Critical,4,4.94,Yes,Closed
+TKT1126,2026-03-11,Login & Access,P4 Low,48,,No,Open
+TKT1354,2026-03-11,Login & Access,P4 Low,48,38.88,No,Closed
+TKT1385,2026-03-11,Login & Access,P2 High,8,10.05,Yes,Closed
+TKT1510,2026-03-11,Hardware,P1 Critical,4,2.79,No,Closed
+TKT1715,2026-03-11,Network,P2 High,8,5.55,No,Closed
+TKT1722,2026-03-11,Software Issue,P4 Low,48,39.05,No,Closed
+TKT1856,2026-03-11,Email & Collaboration,P2 High,8,8.47,Yes,Closed
+TKT0040,2026-03-12,Login & Access,P3 Medium,24,15.82,No,Closed
+TKT1321,2026-03-12,Software Issue,P2 High,8,0.5,No,Closed
+TKT1344,2026-03-12,Login & Access,P3 Medium,24,11.74,No,Closed
+TKT1643,2026-03-12,Email & Collaboration,P2 High,8,10.87,Yes,Closed
+TKT0036,2026-03-13,Software Issue,P3 Medium,24,19.75,No,Closed
+TKT0195,2026-03-13,Software Issue,P3 Medium,24,13.77,No,Closed
+TKT0322,2026-03-13,Network,P2 High,8,6.56,No,Closed
+TKT1241,2026-03-13,Network,P3 Medium,24,23.91,No,Closed
+TKT1477,2026-03-13,Hardware,P2 High,8,7.76,No,Closed
+TKT1492,2026-03-13,Email & Collaboration,P4 Low,48,0.5,No,Closed
+TKT1497,2026-03-13,Email & Collaboration,P3 Medium,24,27.35,Yes,Closed
+TKT1560,2026-03-13,Login & Access,P3 Medium,24,9.04,No,Closed
+TKT1779,2026-03-13,Hardware,P3 Medium,24,23.03,No,Closed
+TKT0007,2026-03-14,Software Issue,P2 High,8,10.75,Yes,Closed
+TKT0360,2026-03-14,Software Issue,P1 Critical,4,1.57,No,Closed
+TKT0609,2026-03-14,Email & Collaboration,P4 Low,48,63.52,Yes,Closed
+TKT0977,2026-03-14,Software Issue,P4 Low,48,38.72,No,Closed
+TKT1039,2026-03-14,Email & Collaboration,P2 High,8,6.6,No,Closed
+TKT1393,2026-03-14,Login & Access,P3 Medium,24,27.33,Yes,Closed
+TKT1402,2026-03-14,Hardware,P4 Low,48,37.96,No,Closed
+TKT1469,2026-03-14,Network,P2 High,8,0.63,No,Closed
+TKT1494,2026-03-14,Login & Access,P4 Low,48,51.87,Yes,Closed
+TKT0796,2026-03-15,Email & Collaboration,P4 Low,48,26.11,No,Closed
+TKT0888,2026-03-15,Software Issue,P3 Medium,24,19.11,No,Closed
+TKT1280,2026-03-15,Software Issue,P3 Medium,24,10.26,No,Closed
+TKT1601,2026-03-15,Login & Access,P1 Critical,4,0.5,No,Closed
+TKT1608,2026-03-15,Network,P4 Low,48,30.55,No,Closed
+TKT1932,2026-03-15,Network,P4 Low,48,29.89,No,Closed
+TKT1976,2026-03-15,Network,P1 Critical,4,5.19,Yes,Closed
+TKT0001,2026-03-16,Email & Collaboration,P1 Critical,4,1.55,No,Closed
+TKT0270,2026-03-16,Login & Access,P1 Critical,4,3.42,No,Closed
+TKT0377,2026-03-16,Network,P3 Medium,24,12.96,No,Closed
+TKT1462,2026-03-16,Software Issue,P2 High,8,6.66,No,Closed
+TKT1770,2026-03-16,Email & Collaboration,P4 Low,48,45.17,No,Closed
+TKT0044,2026-03-17,Software Issue,P3 Medium,24,19.63,No,Closed
+TKT0118,2026-03-17,Software Issue,P3 Medium,24,,Yes,Open
+TKT0131,2026-03-17,Hardware,P2 High,8,7.49,No,Closed
+TKT0337,2026-03-17,Network,P3 Medium,24,36.91,Yes,Closed
+TKT0491,2026-03-17,Login & Access,P4 Low,48,31.93,No,Closed
+TKT0508,2026-03-17,Software Issue,P2 High,8,9.82,Yes,Closed
+TKT0893,2026-03-17,Network,P1 Critical,4,3.53,No,Closed
+TKT1255,2026-03-17,Hardware,P3 Medium,24,9.1,No,Closed
+TKT1399,2026-03-17,Hardware,P2 High,8,8.62,Yes,Closed
+TKT1444,2026-03-17,Login & Access,P2 High,8,5.69,No,Closed
+TKT1813,2026-03-17,Hardware,P3 Medium,24,18.39,No,Closed
+TKT1975,2026-03-17,Network,P1 Critical,4,2.63,No,Closed
+TKT0184,2026-03-18,Software Issue,P1 Critical,4,5.65,Yes,Closed
+TKT0905,2026-03-18,Login & Access,P4 Low,48,68.26,Yes,Closed
+TKT1122,2026-03-18,Login & Access,P4 Low,48,28.4,No,Closed
+TKT1157,2026-03-18,Hardware,P4 Low,48,31.4,No,Closed
+TKT1158,2026-03-18,Email & Collaboration,P3 Medium,24,5.33,No,Closed
+TKT1274,2026-03-18,Network,P2 High,8,6.39,No,Closed
+TKT1363,2026-03-18,Login & Access,P3 Medium,24,17.17,No,Closed
+TKT1416,2026-03-18,Software Issue,P3 Medium,24,16.62,No,Closed
+TKT1421,2026-03-18,Software Issue,P3 Medium,24,18.77,No,Closed
+TKT1688,2026-03-18,Email & Collaboration,P3 Medium,24,19.11,No,Closed
+TKT1689,2026-03-18,Email & Collaboration,P2 High,8,,Yes,Open
+TKT1808,2026-03-18,Login & Access,P2 High,8,11.86,Yes,Closed
+TKT1962,2026-03-18,Network,P4 Low,48,,No,Open
+TKT0034,2026-03-19,Network,P4 Low,48,43.99,No,Closed
+TKT0289,2026-03-19,Login & Access,P4 Low,48,20.76,No,Closed
+TKT0390,2026-03-19,Hardware,P4 Low,48,,No,Open
+TKT0413,2026-03-19,Login & Access,P3 Medium,24,20.78,No,Closed
+TKT0772,2026-03-19,Email & Collaboration,P2 High,8,9.0,Yes,Closed
+TKT0852,2026-03-19,Software Issue,P4 Low,48,27.16,No,Closed
+TKT0917,2026-03-19,Network,P1 Critical,4,2.92,No,Closed
+TKT0975,2026-03-19,Hardware,P3 Medium,24,10.96,No,Closed
+TKT1193,2026-03-19,Login & Access,P1 Critical,4,3.31,No,Closed
+TKT1265,2026-03-19,Software Issue,P3 Medium,24,,No,Open
+TKT1389,2026-03-19,Hardware,P4 Low,48,56.09,Yes,Closed
+TKT1461,2026-03-19,Software Issue,P3 Medium,24,22.76,No,Closed
+TKT1861,2026-03-19,Login & Access,P3 Medium,24,4.88,No,Closed
+TKT0343,2026-03-20,Login & Access,P3 Medium,24,33.14,Yes,Closed
+TKT0566,2026-03-20,Hardware,P1 Critical,4,2.27,No,Closed
+TKT0904,2026-03-20,Hardware,P3 Medium,24,13.05,No,Closed
+TKT0933,2026-03-20,Network,P2 High,8,8.04,Yes,Closed
+TKT1055,2026-03-20,Login & Access,P3 Medium,24,23.19,No,Closed
+TKT1064,2026-03-20,Login & Access,P3 Medium,24,15.11,No,Closed
+TKT1067,2026-03-20,Network,P3 Medium,24,6.18,No,Closed
+TKT1124,2026-03-20,Software Issue,P3 Medium,24,0.8,No,Closed
+TKT1206,2026-03-20,Hardware,P2 High,8,7.12,No,Closed
+TKT0049,2026-03-21,Software Issue,P3 Medium,24,31.57,Yes,Closed
+TKT0050,2026-03-21,Hardware,P1 Critical,4,2.35,No,Closed
+TKT0172,2026-03-21,Network,P3 Medium,24,0.5,No,Closed
+TKT0489,2026-03-21,Login & Access,P1 Critical,4,,No,Open
+TKT0540,2026-03-21,Login & Access,P3 Medium,24,14.84,No,Closed
+TKT0574,2026-03-21,Hardware,P2 High,8,9.31,Yes,Closed
+TKT0578,2026-03-21,Hardware,P4 Low,48,28.72,No,Closed
+TKT0680,2026-03-21,Login & Access,P3 Medium,24,5.32,No,Closed
+TKT0930,2026-03-21,Login & Access,P4 Low,48,44.05,No,Closed
+TKT0979,2026-03-21,Hardware,P3 Medium,24,12.09,No,Closed
+TKT1084,2026-03-21,Hardware,P3 Medium,24,22.56,No,Closed
+TKT1163,2026-03-21,Network,P4 Low,48,30.35,No,Closed
+TKT1200,2026-03-21,Login & Access,P3 Medium,24,15.07,No,Closed
+TKT1272,2026-03-21,Login & Access,P2 High,8,,Yes,Open
+TKT1419,2026-03-21,Email & Collaboration,P2 High,8,13.95,Yes,Closed
+TKT1641,2026-03-21,Network,P2 High,8,7.2,No,Closed
+TKT1761,2026-03-21,Network,P1 Critical,4,3.22,No,Closed
+TKT1781,2026-03-21,Email & Collaboration,P3 Medium,24,5.12,No,Closed
+TKT0052,2026-03-22,Hardware,P3 Medium,24,27.81,Yes,Closed
+TKT0130,2026-03-22,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT0305,2026-03-22,Hardware,P2 High,8,6.45,No,Closed
+TKT0415,2026-03-22,Email & Collaboration,P2 High,8,13.32,Yes,Closed
+TKT0481,2026-03-22,Network,P4 Low,48,10.46,No,Closed
+TKT0495,2026-03-22,Email & Collaboration,P1 Critical,4,3.1,No,Closed
+TKT0531,2026-03-22,Software Issue,P3 Medium,24,10.21,No,Closed
+TKT0733,2026-03-22,Login & Access,P2 High,8,,No,Open
+TKT0880,2026-03-22,Network,P3 Medium,24,,No,Open
+TKT0992,2026-03-22,Login & Access,P3 Medium,24,34.15,Yes,Closed
+TKT1080,2026-03-22,Software Issue,P4 Low,48,23.56,No,Closed
+TKT1767,2026-03-22,Login & Access,P1 Critical,4,0.77,No,Closed
+TKT0047,2026-03-23,Hardware,P2 High,8,0.5,No,Closed
+TKT0217,2026-03-23,Software Issue,P2 High,8,9.71,Yes,Closed
+TKT0221,2026-03-23,Hardware,P2 High,8,6.56,No,Closed
+TKT0462,2026-03-23,Network,P4 Low,48,,No,Open
+TKT0468,2026-03-23,Software Issue,P3 Medium,24,8.72,No,Closed
+TKT0600,2026-03-23,Login & Access,P2 High,8,8.25,Yes,Closed
+TKT0665,2026-03-23,Email & Collaboration,P2 High,8,11.04,Yes,Closed
+TKT1196,2026-03-23,Login & Access,P1 Critical,4,4.51,Yes,Closed
+TKT1407,2026-03-23,Software Issue,P2 High,8,0.5,No,Closed
+TKT1556,2026-03-23,Network,P3 Medium,24,7.82,No,Closed
+TKT1827,2026-03-23,Software Issue,P3 Medium,24,13.83,No,Closed
+TKT1897,2026-03-23,Login & Access,P3 Medium,24,10.11,No,Closed
+TKT1959,2026-03-23,Software Issue,P2 High,8,5.64,No,Closed
+TKT0102,2026-03-24,Hardware,P3 Medium,24,14.69,No,Closed
+TKT0126,2026-03-24,Software Issue,P3 Medium,24,8.91,No,Closed
+TKT0284,2026-03-24,Hardware,P2 High,8,9.36,Yes,Closed
+TKT0356,2026-03-24,Hardware,P3 Medium,24,14.26,No,Closed
+TKT0387,2026-03-24,Login & Access,P2 High,8,,No,Open
+TKT0443,2026-03-24,Software Issue,P3 Medium,24,26.17,Yes,Closed
+TKT0585,2026-03-24,Email & Collaboration,P3 Medium,24,13.37,No,Closed
+TKT0727,2026-03-24,Hardware,P4 Low,48,50.75,Yes,Closed
+TKT1132,2026-03-24,Login & Access,P1 Critical,4,2.79,No,Closed
+TKT1190,2026-03-24,Email & Collaboration,P2 High,8,7.61,No,Closed
+TKT1350,2026-03-24,Network,P2 High,8,4.57,No,Closed
+TKT1457,2026-03-24,Software Issue,P2 High,8,3.39,No,Closed
+TKT1730,2026-03-24,Hardware,P2 High,8,7.83,No,Closed
+TKT0132,2026-03-25,Network,P3 Medium,24,39.46,Yes,Closed
+TKT0234,2026-03-25,Network,P2 High,8,2.13,No,Closed
+TKT0342,2026-03-25,Software Issue,P2 High,8,2.22,No,Closed
+TKT0634,2026-03-25,Software Issue,P1 Critical,4,0.89,No,Closed
+TKT0658,2026-03-25,Software Issue,P3 Medium,24,4.94,No,Closed
+TKT0661,2026-03-25,Software Issue,P1 Critical,4,1.2,No,Closed
+TKT0690,2026-03-25,Network,P4 Low,48,0.64,No,Closed
+TKT0813,2026-03-25,Software Issue,P3 Medium,24,13.88,No,Closed
+TKT0924,2026-03-25,Login & Access,P4 Low,48,46.17,No,Closed
+TKT1468,2026-03-25,Login & Access,P2 High,8,9.91,Yes,Closed
+TKT1853,2026-03-25,Network,P1 Critical,4,,Yes,Open
+TKT1893,2026-03-25,Software Issue,P2 High,8,12.35,Yes,Closed
+TKT0150,2026-03-26,Login & Access,P2 High,8,12.35,Yes,Closed
+TKT0190,2026-03-26,Software Issue,P2 High,8,17.97,Yes,Closed
+TKT0401,2026-03-26,Software Issue,P3 Medium,24,8.63,No,Closed
+TKT0596,2026-03-26,Login & Access,P1 Critical,4,,No,Open
+TKT0691,2026-03-26,Email & Collaboration,P2 High,8,3.71,No,Closed
+TKT0744,2026-03-26,Hardware,P3 Medium,24,29.23,Yes,Closed
+TKT0948,2026-03-26,Software Issue,P3 Medium,24,14.02,No,Closed
+TKT1009,2026-03-26,Email & Collaboration,P2 High,8,9.39,Yes,Closed
+TKT1018,2026-03-26,Hardware,P4 Low,48,5.99,No,Closed
+TKT1068,2026-03-26,Login & Access,P4 Low,48,38.44,No,Closed
+TKT1414,2026-03-26,Login & Access,P3 Medium,24,25.57,Yes,Closed
+TKT1982,2026-03-26,Software Issue,P4 Low,48,21.11,No,Closed
+TKT0082,2026-03-27,Hardware,P1 Critical,4,3.97,No,Closed
+TKT0084,2026-03-27,Login & Access,P3 Medium,24,,Yes,Open
+TKT0092,2026-03-27,Email & Collaboration,P3 Medium,24,,No,Open
+TKT0212,2026-03-27,Login & Access,P1 Critical,4,3.38,No,Closed
+TKT0266,2026-03-27,Network,P3 Medium,24,,Yes,Open
+TKT0439,2026-03-27,Login & Access,P2 High,8,8.72,Yes,Closed
+TKT0985,2026-03-27,Software Issue,P2 High,8,8.13,Yes,Closed
+TKT1136,2026-03-27,Software Issue,P3 Medium,24,18.13,No,Closed
+TKT1611,2026-03-27,Software Issue,P2 High,8,,No,Open
+TKT1632,2026-03-27,Software Issue,P2 High,8,10.6,Yes,Closed
+TKT1708,2026-03-27,Network,P3 Medium,24,24.3,Yes,Closed
+TKT0028,2026-03-28,Network,P3 Medium,24,0.5,No,Closed
+TKT0064,2026-03-28,Email & Collaboration,P1 Critical,4,0.96,No,Closed
+TKT0176,2026-03-28,Login & Access,P1 Critical,4,5.38,Yes,Closed
+TKT0320,2026-03-28,Network,P3 Medium,24,,Yes,Open
+TKT0444,2026-03-28,Login & Access,P3 Medium,24,28.79,Yes,Closed
+TKT1015,2026-03-28,Software Issue,P3 Medium,24,,No,Open
+TKT1028,2026-03-28,Email & Collaboration,P2 High,8,5.61,No,Closed
+TKT1238,2026-03-28,Login & Access,P2 High,8,4.75,No,Closed
+TKT1355,2026-03-28,Email & Collaboration,P2 High,8,9.43,Yes,Closed
+TKT1452,2026-03-28,Hardware,P2 High,8,5.76,No,Closed
+TKT1512,2026-03-28,Login & Access,P4 Low,48,32.88,No,Closed
+TKT1726,2026-03-28,Login & Access,P3 Medium,24,14.44,No,Closed
+TKT1823,2026-03-28,Login & Access,P4 Low,48,50.65,Yes,Closed
+TKT1904,2026-03-28,Network,P3 Medium,24,7.84,No,Closed
+TKT1923,2026-03-28,Software Issue,P2 High,8,8.68,Yes,Closed
+TKT0136,2026-03-29,Hardware,P2 High,8,5.79,No,Closed
+TKT0171,2026-03-29,Login & Access,P2 High,8,4.39,No,Closed
+TKT0467,2026-03-29,Hardware,P3 Medium,24,31.81,Yes,Closed
+TKT0762,2026-03-29,Software Issue,P2 High,8,3.82,No,Closed
+TKT0819,2026-03-29,Login & Access,P3 Medium,24,17.55,No,Closed
+TKT0915,2026-03-29,Software Issue,P2 High,8,5.47,No,Closed
+TKT0916,2026-03-29,Hardware,P3 Medium,24,13.74,No,Closed
+TKT1308,2026-03-29,Hardware,P3 Medium,24,1.82,No,Closed
+TKT1349,2026-03-29,Software Issue,P3 Medium,24,25.15,Yes,Closed
+TKT1546,2026-03-29,Email & Collaboration,P4 Low,48,,No,Open
+TKT1671,2026-03-29,Hardware,P2 High,8,7.37,No,Closed
+TKT0318,2026-03-30,Software Issue,P3 Medium,24,16.05,No,Closed
+TKT0475,2026-03-30,Software Issue,P2 High,8,,Yes,Open
+TKT0518,2026-03-30,Software Issue,P3 Medium,24,33.07,Yes,Closed
+TKT0622,2026-03-30,Login & Access,P2 High,8,5.96,No,Closed
+TKT0810,2026-03-30,Network,P3 Medium,24,8.96,No,Closed
+TKT0814,2026-03-30,Login & Access,P3 Medium,24,22.13,No,Closed
+TKT0920,2026-03-30,Hardware,P3 Medium,24,,No,Open
+TKT1062,2026-03-30,Software Issue,P3 Medium,24,24.93,Yes,Closed
+TKT1129,2026-03-30,Software Issue,P3 Medium,24,23.69,No,Closed
+TKT1368,2026-03-30,Software Issue,P4 Low,48,50.06,Yes,Closed
+TKT1381,2026-03-30,Hardware,P2 High,8,10.74,Yes,Closed
+TKT1426,2026-03-30,Login & Access,P1 Critical,4,4.11,Yes,Closed
+TKT1502,2026-03-30,Email & Collaboration,P4 Low,48,31.16,No,Closed
+TKT1518,2026-03-30,Login & Access,P2 High,8,6.99,No,Closed
+TKT0087,2026-03-31,Hardware,P3 Medium,24,19.64,No,Closed
+TKT0207,2026-03-31,Hardware,P4 Low,48,6.53,No,Closed
+TKT0321,2026-03-31,Login & Access,P4 Low,48,43.9,No,Closed
+TKT0359,2026-03-31,Software Issue,P3 Medium,24,,No,Open
+TKT0375,2026-03-31,Login & Access,P3 Medium,24,16.79,No,Closed
+TKT0845,2026-03-31,Login & Access,P3 Medium,24,31.25,Yes,Closed
+TKT0912,2026-03-31,Login & Access,P3 Medium,24,13.94,No,Closed
+TKT1075,2026-03-31,Software Issue,P2 High,8,9.49,Yes,Closed
+TKT1188,2026-03-31,Software Issue,P2 High,8,4.41,No,Closed
+TKT1293,2026-03-31,Login & Access,P3 Medium,24,17.59,No,Closed
+TKT1353,2026-03-31,Email & Collaboration,P2 High,8,1.72,No,Closed
+TKT1864,2026-03-31,Hardware,P4 Low,48,6.25,No,Closed
+TKT1902,2026-03-31,Software Issue,P1 Critical,4,1.49,No,Closed
+TKT0339,2026-04-01,Software Issue,P4 Low,48,,No,Open
+TKT0409,2026-04-01,Login & Access,P2 High,8,11.82,Yes,Closed
+TKT0473,2026-04-01,Login & Access,P3 Medium,24,34.78,Yes,Closed
+TKT0729,2026-04-01,Login & Access,P1 Critical,4,4.2,Yes,Closed
+TKT0956,2026-04-01,Email & Collaboration,P2 High,8,1.48,No,Closed
+TKT1027,2026-04-01,Software Issue,P3 Medium,24,11.73,No,Closed
+TKT1135,2026-04-01,Software Issue,P3 Medium,24,15.74,No,Closed
+TKT1185,2026-04-01,Email & Collaboration,P3 Medium,24,20.48,No,Closed
+TKT1276,2026-04-01,Email & Collaboration,P2 High,8,8.11,Yes,Closed
+TKT1802,2026-04-01,Login & Access,P3 Medium,24,18.63,No,Closed
+TKT1911,2026-04-01,Email & Collaboration,P2 High,8,13.48,Yes,Closed
+TKT0177,2026-04-02,Login & Access,P3 Medium,24,19.44,No,Closed
+TKT0367,2026-04-02,Network,P3 Medium,24,10.36,No,Closed
+TKT0516,2026-04-02,Network,P3 Medium,24,6.64,No,Closed
+TKT0567,2026-04-02,Login & Access,P2 High,8,4.49,No,Closed
+TKT0774,2026-04-02,Network,P3 Medium,24,24.48,Yes,Closed
+TKT0844,2026-04-02,Login & Access,P2 High,8,2.22,No,Closed
+TKT0855,2026-04-02,Network,P2 High,8,10.87,Yes,Closed
+TKT0860,2026-04-02,Software Issue,P3 Medium,24,,No,Open
+TKT1034,2026-04-02,Software Issue,P2 High,8,7.1,No,Closed
+TKT1050,2026-04-02,Software Issue,P3 Medium,24,4.38,No,Closed
+TKT1180,2026-04-02,Network,P4 Low,48,13.32,No,Closed
+TKT1392,2026-04-02,Network,P2 High,8,9.73,Yes,Closed
+TKT1420,2026-04-02,Network,P2 High,8,,No,Open
+TKT1907,2026-04-02,Login & Access,P2 High,8,10.62,Yes,Closed
+TKT0006,2026-04-03,Software Issue,P4 Low,48,,No,Open
+TKT0111,2026-04-03,Email & Collaboration,P4 Low,48,18.94,No,Closed
+TKT0297,2026-04-03,Network,P4 Low,48,53.66,Yes,Closed
+TKT0736,2026-04-03,Hardware,P2 High,8,,Yes,Open
+TKT0754,2026-04-03,Login & Access,P3 Medium,24,7.33,No,Closed
+TKT1465,2026-04-03,Email & Collaboration,P3 Medium,24,25.15,Yes,Closed
+TKT1665,2026-04-03,Hardware,P4 Low,48,44.9,No,Closed
+TKT1687,2026-04-03,Login & Access,P2 High,8,7.72,No,Closed
+TKT1733,2026-04-03,Hardware,P1 Critical,4,0.5,No,Closed
+TKT1891,2026-04-03,Software Issue,P2 High,8,2.54,No,Closed
+TKT1138,2026-04-04,Software Issue,P4 Low,48,56.5,Yes,Closed
+TKT1240,2026-04-04,Software Issue,P3 Medium,24,24.63,Yes,Closed
+TKT1366,2026-04-04,Login & Access,P2 High,8,,Yes,Open
+TKT1695,2026-04-04,Software Issue,P1 Critical,4,5.02,Yes,Closed
+TKT1847,2026-04-04,Software Issue,P3 Medium,24,9.82,No,Closed
+TKT0083,2026-04-05,Software Issue,P3 Medium,24,20.6,No,Closed
+TKT0200,2026-04-05,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT0250,2026-04-05,Hardware,P3 Medium,24,15.33,No,Closed
+TKT0474,2026-04-05,Network,P3 Medium,24,6.49,No,Closed
+TKT0557,2026-04-05,Network,P3 Medium,24,40.2,Yes,Closed
+TKT0737,2026-04-05,Email & Collaboration,P2 High,8,3.42,No,Closed
+TKT0850,2026-04-05,Login & Access,P3 Medium,24,16.57,No,Closed
+TKT1086,2026-04-05,Login & Access,P4 Low,48,19.08,No,Closed
+TKT1768,2026-04-05,Hardware,P3 Medium,24,,No,Open
+TKT1958,2026-04-05,Login & Access,P1 Critical,4,4.08,Yes,Closed
+TKT0139,2026-04-06,Hardware,P4 Low,48,39.55,No,Closed
+TKT0148,2026-04-06,Login & Access,P1 Critical,4,0.51,No,Closed
+TKT0180,2026-04-06,Email & Collaboration,P3 Medium,24,29.45,Yes,Closed
+TKT0278,2026-04-06,Network,P3 Medium,24,19.61,No,Closed
+TKT0410,2026-04-06,Hardware,P4 Low,48,48.4,Yes,Closed
+TKT0534,2026-04-06,Network,P3 Medium,24,15.85,No,Closed
+TKT0538,2026-04-06,Software Issue,P1 Critical,4,3.52,No,Closed
+TKT0800,2026-04-06,Login & Access,P3 Medium,24,16.33,No,Closed
+TKT0826,2026-04-06,Software Issue,P3 Medium,24,31.65,Yes,Closed
+TKT1112,2026-04-06,Network,P3 Medium,24,26.82,Yes,Closed
+TKT1183,2026-04-06,Hardware,P3 Medium,24,19.89,No,Closed
+TKT1269,2026-04-06,Login & Access,P4 Low,48,40.75,No,Closed
+TKT1699,2026-04-06,Network,P2 High,8,11.84,Yes,Closed
+TKT1866,2026-04-06,Network,P2 High,8,14.56,Yes,Closed
+TKT0683,2026-04-07,Hardware,P3 Medium,24,17.94,No,Closed
+TKT0763,2026-04-07,Email & Collaboration,P3 Medium,24,27.27,Yes,Closed
+TKT0803,2026-04-07,Network,P3 Medium,24,,Yes,Open
+TKT0866,2026-04-07,Network,P3 Medium,24,13.08,No,Closed
+TKT0957,2026-04-07,Network,P2 High,8,6.13,No,Closed
+TKT1096,2026-04-07,Network,P2 High,8,8.46,Yes,Closed
+TKT1242,2026-04-07,Software Issue,P2 High,8,3.14,No,Closed
+TKT1347,2026-04-07,Network,P3 Medium,24,31.39,Yes,Closed
+TKT1406,2026-04-07,Email & Collaboration,P2 High,8,,Yes,Open
+TKT1720,2026-04-07,Hardware,P2 High,8,0.5,No,Closed
+TKT1753,2026-04-07,Network,P2 High,8,7.09,No,Closed
+TKT1795,2026-04-07,Hardware,P2 High,8,0.5,No,Closed
+TKT1919,2026-04-07,Network,P2 High,8,1.68,No,Closed
+TKT0149,2026-04-08,Software Issue,P2 High,8,4.52,No,Closed
+TKT0201,2026-04-08,Software Issue,P2 High,8,,No,Open
+TKT0220,2026-04-08,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT0486,2026-04-08,Login & Access,P3 Medium,24,10.54,No,Closed
+TKT0593,2026-04-08,Network,P2 High,8,13.4,Yes,Closed
+TKT0603,2026-04-08,Software Issue,P2 High,8,5.35,No,Closed
+TKT0777,2026-04-08,Software Issue,P3 Medium,24,13.95,No,Closed
+TKT0835,2026-04-08,Login & Access,P2 High,8,5.54,No,Closed
+TKT0952,2026-04-08,Login & Access,P4 Low,48,19.53,No,Closed
+TKT1825,2026-04-08,Network,P4 Low,48,45.69,No,Closed
+TKT0685,2026-04-09,Hardware,P4 Low,48,31.73,No,Closed
+TKT0788,2026-04-09,Hardware,P2 High,8,9.16,Yes,Closed
+TKT1025,2026-04-09,Hardware,P2 High,8,0.5,No,Closed
+TKT1432,2026-04-09,Software Issue,P3 Medium,24,38.6,Yes,Closed
+TKT1493,2026-04-09,Network,P2 High,8,10.59,Yes,Closed
+TKT1615,2026-04-09,Login & Access,P4 Low,48,19.24,No,Closed
+TKT1652,2026-04-09,Software Issue,P3 Medium,24,13.97,No,Closed
+TKT0226,2026-04-10,Network,P3 Medium,24,3.88,No,Closed
+TKT0641,2026-04-10,Email & Collaboration,P1 Critical,4,4.64,Yes,Closed
+TKT0669,2026-04-10,Software Issue,P2 High,8,4.61,No,Closed
+TKT0700,2026-04-10,Network,P3 Medium,24,16.94,No,Closed
+TKT0750,2026-04-10,Network,P2 High,8,12.42,Yes,Closed
+TKT0838,2026-04-10,Network,P2 High,8,5.73,No,Closed
+TKT1176,2026-04-10,Software Issue,P3 Medium,24,14.21,No,Closed
+TKT1296,2026-04-10,Software Issue,P3 Medium,24,15.98,No,Closed
+TKT1324,2026-04-10,Email & Collaboration,P2 High,8,5.96,No,Closed
+TKT1617,2026-04-10,Email & Collaboration,P2 High,8,7.54,No,Closed
+TKT0154,2026-04-11,Software Issue,P3 Medium,24,,Yes,Open
+TKT0192,2026-04-11,Software Issue,P3 Medium,24,23.95,No,Closed
+TKT0247,2026-04-11,Email & Collaboration,P3 Medium,24,0.5,No,Closed
+TKT0385,2026-04-11,Software Issue,P1 Critical,4,2.34,No,Closed
+TKT0671,2026-04-11,Login & Access,P3 Medium,24,27.61,Yes,Closed
+TKT0674,2026-04-11,Email & Collaboration,P3 Medium,24,8.7,No,Closed
+TKT0951,2026-04-11,Login & Access,P3 Medium,24,,Yes,Open
+TKT1161,2026-04-11,Login & Access,P3 Medium,24,,Yes,Open
+TKT1251,2026-04-11,Login & Access,P3 Medium,24,24.99,Yes,Closed
+TKT1483,2026-04-11,Login & Access,P3 Medium,24,24.15,Yes,Closed
+TKT1659,2026-04-11,Software Issue,P3 Medium,24,14.38,No,Closed
+TKT1691,2026-04-11,Software Issue,P3 Medium,24,3.16,No,Closed
+TKT1783,2026-04-11,Login & Access,P1 Critical,4,3.86,No,Closed
+TKT1848,2026-04-11,Software Issue,P2 High,8,7.76,No,Closed
+TKT1974,2026-04-11,Software Issue,P3 Medium,24,18.39,No,Closed
+TKT0283,2026-04-12,Email & Collaboration,P3 Medium,24,35.12,Yes,Closed
+TKT0363,2026-04-12,Software Issue,P3 Medium,24,,No,Open
+TKT0635,2026-04-12,Email & Collaboration,P1 Critical,4,4.05,Yes,Closed
+TKT0798,2026-04-12,Software Issue,P4 Low,48,36.66,No,Closed
+TKT0946,2026-04-12,Login & Access,P2 High,8,4.24,No,Closed
+TKT1030,2026-04-12,Hardware,P3 Medium,24,19.95,No,Closed
+TKT1371,2026-04-12,Network,P3 Medium,24,6.02,No,Closed
+TKT1523,2026-04-12,Network,P3 Medium,24,10.82,No,Closed
+TKT1554,2026-04-12,Network,P1 Critical,4,3.11,No,Closed
+TKT0029,2026-04-13,Login & Access,P3 Medium,24,23.02,No,Closed
+TKT0054,2026-04-13,Hardware,P3 Medium,24,,No,Open
+TKT0211,2026-04-13,Software Issue,P3 Medium,24,24.92,Yes,Closed
+TKT0255,2026-04-13,Software Issue,P1 Critical,4,2.21,No,Closed
+TKT0291,2026-04-13,Email & Collaboration,P4 Low,48,,No,Open
+TKT0329,2026-04-13,Network,P3 Medium,24,8.93,No,Closed
+TKT0670,2026-04-13,Network,P3 Medium,24,7.19,No,Closed
+TKT0865,2026-04-13,Login & Access,P4 Low,48,63.88,Yes,Closed
+TKT1095,2026-04-13,Software Issue,P3 Medium,24,,No,Open
+TKT1314,2026-04-13,Email & Collaboration,P4 Low,48,37.44,No,Closed
+TKT1315,2026-04-13,Network,P3 Medium,24,6.2,No,Closed
+TKT1463,2026-04-13,Email & Collaboration,P3 Medium,24,36.48,Yes,Closed
+TKT1524,2026-04-13,Login & Access,P3 Medium,24,31.64,Yes,Closed
+TKT1718,2026-04-13,Login & Access,P2 High,8,,No,Open
+TKT1946,2026-04-13,Hardware,P3 Medium,24,23.89,No,Closed
+TKT0304,2026-04-14,Network,P4 Low,48,40.94,No,Closed
+TKT0487,2026-04-14,Hardware,P4 Low,48,36.9,No,Closed
+TKT1154,2026-04-14,Login & Access,P3 Medium,24,,No,Open
+TKT1298,2026-04-14,Hardware,P4 Low,48,,No,Open
+TKT1337,2026-04-14,Login & Access,P4 Low,48,0.5,No,Closed
+TKT1409,2026-04-14,Software Issue,P1 Critical,4,3.03,No,Closed
+TKT1862,2026-04-14,Network,P2 High,8,8.68,Yes,Closed
+TKT1871,2026-04-14,Software Issue,P3 Medium,24,11.33,No,Closed
+TKT0327,2026-04-15,Software Issue,P2 High,8,5.17,No,Closed
+TKT0541,2026-04-15,Login & Access,P3 Medium,24,53.94,Yes,Closed
+TKT0606,2026-04-15,Login & Access,P2 High,8,7.88,No,Closed
+TKT0613,2026-04-15,Software Issue,P2 High,8,6.21,No,Closed
+TKT0677,2026-04-15,Login & Access,P3 Medium,24,35.35,Yes,Closed
+TKT0808,2026-04-15,Network,P3 Medium,24,21.0,No,Closed
+TKT0941,2026-04-15,Email & Collaboration,P4 Low,48,,No,Open
+TKT0995,2026-04-15,Software Issue,P2 High,8,11.49,Yes,Closed
+TKT1564,2026-04-15,Software Issue,P2 High,8,7.4,No,Closed
+TKT1898,2026-04-15,Login & Access,P3 Medium,24,3.06,No,Closed
+TKT1960,2026-04-15,Login & Access,P2 High,8,13.32,Yes,Closed
+TKT0119,2026-04-16,Login & Access,P4 Low,48,49.86,Yes,Closed
+TKT0167,2026-04-16,Software Issue,P2 High,8,11.35,Yes,Closed
+TKT0493,2026-04-16,Software Issue,P2 High,8,10.79,Yes,Closed
+TKT0512,2026-04-16,Email & Collaboration,P2 High,8,7.09,No,Closed
+TKT0591,2026-04-16,Login & Access,P3 Medium,24,32.62,Yes,Closed
+TKT0747,2026-04-16,Email & Collaboration,P4 Low,48,16.95,No,Closed
+TKT0909,2026-04-16,Network,P4 Low,48,43.33,No,Closed
+TKT1057,2026-04-16,Software Issue,P3 Medium,24,,Yes,Open
+TKT1253,2026-04-16,Login & Access,P2 High,8,14.12,Yes,Closed
+TKT1302,2026-04-16,Network,P3 Medium,24,19.71,No,Closed
+TKT1479,2026-04-16,Login & Access,P4 Low,48,61.57,Yes,Closed
+TKT1598,2026-04-16,Hardware,P2 High,8,2.87,No,Closed
+TKT1727,2026-04-16,Software Issue,P3 Medium,24,22.04,No,Closed
+TKT1739,2026-04-16,Hardware,P2 High,8,11.21,Yes,Closed
+TKT0053,2026-04-17,Network,P4 Low,48,43.5,No,Closed
+TKT0075,2026-04-17,Login & Access,P3 Medium,24,10.17,No,Closed
+TKT0298,2026-04-17,Login & Access,P1 Critical,4,6.23,Yes,Closed
+TKT0300,2026-04-17,Hardware,P2 High,8,,Yes,Open
+TKT0331,2026-04-17,Network,P3 Medium,24,19.88,No,Closed
+TKT0347,2026-04-17,Email & Collaboration,P1 Critical,4,1.38,No,Closed
+TKT0420,2026-04-17,Login & Access,P3 Medium,24,15.22,No,Closed
+TKT0426,2026-04-17,Login & Access,P2 High,8,0.5,No,Closed
+TKT0547,2026-04-17,Network,P3 Medium,24,32.32,Yes,Closed
+TKT0597,2026-04-17,Email & Collaboration,P3 Medium,24,12.8,No,Closed
+TKT0650,2026-04-17,Network,P3 Medium,24,3.96,No,Closed
+TKT0790,2026-04-17,Email & Collaboration,P3 Medium,24,27.29,Yes,Closed
+TKT0998,2026-04-17,Network,P3 Medium,24,27.07,Yes,Closed
+TKT1267,2026-04-17,Hardware,P2 High,8,3.49,No,Closed
+TKT1436,2026-04-17,Login & Access,P2 High,8,8.24,Yes,Closed
+TKT1710,2026-04-17,Login & Access,P3 Medium,24,20.02,No,Closed
+TKT1858,2026-04-17,Login & Access,P2 High,8,,No,Open
+TKT1972,2026-04-17,Email & Collaboration,P3 Medium,24,10.33,No,Closed
+TKT0069,2026-04-18,Email & Collaboration,P3 Medium,24,22.66,No,Closed
+TKT0224,2026-04-18,Network,P2 High,8,2.59,No,Closed
+TKT0351,2026-04-18,Network,P3 Medium,24,25.87,Yes,Closed
+TKT0615,2026-04-18,Email & Collaboration,P1 Critical,4,3.82,No,Closed
+TKT0642,2026-04-18,Network,P3 Medium,24,7.25,No,Closed
+TKT0739,2026-04-18,Software Issue,P2 High,8,1.5,No,Closed
+TKT0966,2026-04-18,Software Issue,P4 Low,48,7.86,No,Closed
+TKT0999,2026-04-18,Hardware,P4 Low,48,34.07,No,Closed
+TKT1047,2026-04-18,Login & Access,P3 Medium,24,11.23,No,Closed
+TKT1089,2026-04-18,Email & Collaboration,P3 Medium,24,11.19,No,Closed
+TKT1150,2026-04-18,Email & Collaboration,P4 Low,48,,No,Open
+TKT1603,2026-04-18,Login & Access,P3 Medium,24,10.49,No,Closed
+TKT0293,2026-04-19,Network,P2 High,8,4.69,No,Closed
+TKT0393,2026-04-19,Software Issue,P4 Low,48,19.27,No,Closed
+TKT0937,2026-04-19,Software Issue,P2 High,8,9.18,Yes,Closed
+TKT1097,2026-04-19,Login & Access,P2 High,8,4.62,No,Closed
+TKT1137,2026-04-19,Software Issue,P3 Medium,24,23.59,No,Closed
+TKT1544,2026-04-19,Network,P2 High,8,5.99,No,Closed
+TKT1816,2026-04-19,Hardware,P3 Medium,24,25.77,Yes,Closed
+TKT0010,2026-04-20,Login & Access,P2 High,8,6.36,No,Closed
+TKT0078,2026-04-20,Hardware,P2 High,8,1.76,No,Closed
+TKT0088,2026-04-20,Email & Collaboration,P3 Medium,24,9.16,No,Closed
+TKT0268,2026-04-20,Software Issue,P3 Medium,24,18.6,No,Closed
+TKT0943,2026-04-20,Email & Collaboration,P3 Medium,24,21.01,No,Closed
+TKT1078,2026-04-20,Login & Access,P2 High,8,15.99,Yes,Closed
+TKT1114,2026-04-20,Software Issue,P2 High,8,10.0,Yes,Closed
+TKT1209,2026-04-20,Software Issue,P1 Critical,4,2.7,No,Closed
+TKT1453,2026-04-20,Email & Collaboration,P4 Low,48,55.45,Yes,Closed
+TKT1501,2026-04-20,Hardware,P4 Low,48,,No,Open
+TKT1582,2026-04-20,Network,P3 Medium,24,6.93,No,Closed
+TKT1799,2026-04-20,Email & Collaboration,P3 Medium,24,28.17,Yes,Closed
+TKT1860,2026-04-20,Hardware,P3 Medium,24,27.77,Yes,Closed
+TKT1876,2026-04-20,Software Issue,P3 Medium,24,10.08,No,Closed
+TKT0157,2026-04-21,Login & Access,P3 Medium,24,13.31,No,Closed
+TKT0338,2026-04-21,Software Issue,P1 Critical,4,5.56,Yes,Closed
+TKT0545,2026-04-21,Login & Access,P3 Medium,24,7.97,No,Closed
+TKT0732,2026-04-21,Email & Collaboration,P4 Low,48,33.77,No,Closed
+TKT0876,2026-04-21,Software Issue,P3 Medium,24,7.82,No,Closed
+TKT1026,2026-04-21,Software Issue,P2 High,8,3.13,No,Closed
+TKT1332,2026-04-21,Login & Access,P4 Low,48,24.18,No,Closed
+TKT1714,2026-04-21,Software Issue,P4 Low,48,70.78,Yes,Closed
+TKT1798,2026-04-21,Login & Access,P3 Medium,24,27.14,Yes,Closed
+TKT0263,2026-04-22,Software Issue,P4 Low,48,55.45,Yes,Closed
+TKT0498,2026-04-22,Login & Access,P3 Medium,24,10.39,No,Closed
+TKT0532,2026-04-22,Software Issue,P2 High,8,10.71,Yes,Closed
+TKT0546,2026-04-22,Hardware,P1 Critical,4,2.79,No,Closed
+TKT0853,2026-04-22,Network,P4 Low,48,16.95,No,Closed
+TKT1091,2026-04-22,Login & Access,P2 High,8,16.5,Yes,Closed
+TKT1192,2026-04-22,Login & Access,P3 Medium,24,11.86,No,Closed
+TKT1263,2026-04-22,Hardware,P1 Critical,4,1.03,No,Closed
+TKT1286,2026-04-22,Network,P2 High,8,8.72,Yes,Closed
+TKT1590,2026-04-22,Software Issue,P1 Critical,4,3.0,No,Closed
+TKT1696,2026-04-22,Login & Access,P2 High,8,5.16,No,Closed
+TKT1881,2026-04-22,Login & Access,P3 Medium,24,10.82,No,Closed
+TKT1939,2026-04-22,Login & Access,P4 Low,48,16.09,No,Closed
+TKT0702,2026-04-23,Hardware,P3 Medium,24,12.17,No,Closed
+TKT0823,2026-04-23,Login & Access,P4 Low,48,,Yes,Open
+TKT1243,2026-04-23,Login & Access,P1 Critical,4,3.77,No,Closed
+TKT1413,2026-04-23,Login & Access,P3 Medium,24,31.05,Yes,Closed
+TKT1574,2026-04-23,Network,P3 Medium,24,14.95,No,Closed
+TKT0017,2026-04-24,Hardware,P2 High,8,10.7,Yes,Closed
+TKT0038,2026-04-24,Login & Access,P1 Critical,4,3.19,No,Closed
+TKT0311,2026-04-24,Login & Access,P3 Medium,24,21.33,No,Closed
+TKT0326,2026-04-24,Network,P3 Medium,24,17.03,No,Closed
+TKT0402,2026-04-24,Network,P3 Medium,24,19.86,No,Closed
+TKT0559,2026-04-24,Email & Collaboration,P4 Low,48,32.76,No,Closed
+TKT0660,2026-04-24,Login & Access,P2 High,8,8.96,Yes,Closed
+TKT0675,2026-04-24,Software Issue,P3 Medium,24,31.45,Yes,Closed
+TKT0799,2026-04-24,Network,P2 High,8,7.55,No,Closed
+TKT1001,2026-04-24,Software Issue,P3 Medium,24,8.94,No,Closed
+TKT1281,2026-04-24,Login & Access,P1 Critical,4,3.43,No,Closed
+TKT1375,2026-04-24,Software Issue,P2 High,8,3.4,No,Closed
+TKT1521,2026-04-24,Software Issue,P4 Low,48,22.38,No,Closed
+TKT1585,2026-04-24,Network,P3 Medium,24,26.22,Yes,Closed
+TKT1634,2026-04-24,Software Issue,P3 Medium,24,16.2,No,Closed
+TKT1709,2026-04-24,Software Issue,P3 Medium,24,19.33,No,Closed
+TKT0086,2026-04-25,Hardware,P2 High,8,4.93,No,Closed
+TKT0431,2026-04-25,Software Issue,P2 High,8,1.42,No,Closed
+TKT0879,2026-04-25,Network,P3 Medium,24,30.75,Yes,Closed
+TKT0884,2026-04-25,Software Issue,P3 Medium,24,29.51,Yes,Closed
+TKT1445,2026-04-25,Software Issue,P1 Critical,4,6.18,Yes,Closed
+TKT1565,2026-04-25,Software Issue,P1 Critical,4,5.34,Yes,Closed
+TKT1686,2026-04-25,Software Issue,P3 Medium,24,3.93,No,Closed
+TKT1698,2026-04-25,Network,P3 Medium,24,30.27,Yes,Closed
+TKT1880,2026-04-25,Hardware,P2 High,8,5.76,No,Closed
+TKT1896,2026-04-25,Software Issue,P2 High,8,1.37,No,Closed
+TKT0394,2026-04-26,Hardware,P1 Critical,4,,No,Open
+TKT0590,2026-04-26,Login & Access,P3 Medium,24,0.5,No,Closed
+TKT0652,2026-04-26,Email & Collaboration,P3 Medium,24,30.0,Yes,Closed
+TKT1013,2026-04-26,Login & Access,P1 Critical,4,3.63,No,Closed
+TKT1170,2026-04-26,Login & Access,P3 Medium,24,14.01,No,Closed
+TKT1277,2026-04-26,Network,P2 High,8,10.5,Yes,Closed
+TKT1583,2026-04-26,Email & Collaboration,P2 High,8,6.51,No,Closed
+TKT1755,2026-04-26,Login & Access,P3 Medium,24,17.17,No,Closed
+TKT0107,2026-04-27,Email & Collaboration,P4 Low,48,35.88,No,Closed
+TKT0397,2026-04-27,Email & Collaboration,P1 Critical,4,3.44,No,Closed
+TKT0403,2026-04-27,Hardware,P3 Medium,24,,No,Open
+TKT0472,2026-04-27,Hardware,P3 Medium,24,22.54,No,Closed
+TKT0579,2026-04-27,Network,P3 Medium,24,14.4,No,Closed
+TKT0621,2026-04-27,Hardware,P4 Low,48,21.54,No,Closed
+TKT0624,2026-04-27,Login & Access,P3 Medium,24,19.65,No,Closed
+TKT1275,2026-04-27,Software Issue,P2 High,8,11.11,Yes,Closed
+TKT1285,2026-04-27,Network,P4 Low,48,10.81,No,Closed
+TKT1306,2026-04-27,Email & Collaboration,P3 Medium,24,0.5,No,Closed
+TKT1342,2026-04-27,Email & Collaboration,P3 Medium,24,34.76,Yes,Closed
+TKT1817,2026-04-27,Network,P3 Medium,24,20.82,No,Closed
+TKT1924,2026-04-27,Network,P3 Medium,24,,No,Open
+TKT1998,2026-04-27,Email & Collaboration,P1 Critical,4,3.84,No,Closed
+TKT0019,2026-04-28,Email & Collaboration,P2 High,8,10.76,Yes,Closed
+TKT0570,2026-04-28,Login & Access,P3 Medium,24,5.9,No,Closed
+TKT0581,2026-04-28,Login & Access,P3 Medium,24,25.55,Yes,Closed
+TKT0651,2026-04-28,Login & Access,P2 High,8,12.1,Yes,Closed
+TKT0863,2026-04-28,Network,P4 Low,48,32.75,No,Closed
+TKT0945,2026-04-28,Software Issue,P1 Critical,4,1.97,No,Closed
+TKT1006,2026-04-28,Login & Access,P4 Low,48,64.74,Yes,Closed
+TKT1036,2026-04-28,Software Issue,P4 Low,48,16.31,No,Closed
+TKT1246,2026-04-28,Software Issue,P4 Low,48,28.15,No,Closed
+TKT1534,2026-04-28,Network,P3 Medium,24,15.33,No,Closed
+TKT1956,2026-04-28,Network,P3 Medium,24,12.38,No,Closed
+TKT0166,2026-04-29,Network,P4 Low,48,30.3,No,Closed
+TKT0643,2026-04-29,Network,P2 High,8,7.5,No,Closed
+TKT0913,2026-04-29,Login & Access,P2 High,8,8.26,Yes,Closed
+TKT0987,2026-04-29,Email & Collaboration,P1 Critical,4,0.5,No,Closed
+TKT1202,2026-04-29,Login & Access,P1 Critical,4,6.76,Yes,Closed
+TKT1259,2026-04-29,Login & Access,P4 Low,48,50.76,Yes,Closed
+TKT1454,2026-04-29,Software Issue,P2 High,8,7.72,No,Closed
+TKT1604,2026-04-29,Software Issue,P3 Medium,24,11.13,No,Closed
+TKT1610,2026-04-29,Hardware,P4 Low,48,,No,Open
+TKT1651,2026-04-29,Login & Access,P3 Medium,24,25.55,Yes,Closed
+TKT1725,2026-04-29,Network,P3 Medium,24,26.29,Yes,Closed
+TKT1760,2026-04-29,Network,P3 Medium,24,0.5,No,Closed
+TKT1895,2026-04-29,Hardware,P4 Low,48,17.4,No,Closed
+TKT1967,2026-04-29,Network,P4 Low,48,16.76,No,Closed
+TKT0780,2026-04-30,Hardware,P4 Low,48,41.64,No,Closed
+TKT1268,2026-04-30,Network,P1 Critical,4,4.73,Yes,Closed
+TKT1922,2026-04-30,Network,P4 Low,48,44.16,No,Closed
+TKT1929,2026-04-30,Software Issue,P1 Critical,4,1.86,No,Closed
+TKT1986,2026-04-30,Software Issue,P4 Low,48,32.56,No,Closed
+TKT0170,2026-05-01,Software Issue,P2 High,8,,No,Open
+TKT0555,2026-05-01,Login & Access,P4 Low,48,11.73,No,Closed
+TKT0592,2026-05-01,Hardware,P3 Medium,24,9.99,No,Closed
+TKT0608,2026-05-01,Login & Access,P3 Medium,24,8.55,No,Closed
+TKT0709,2026-05-01,Software Issue,P3 Medium,24,11.0,No,Closed
+TKT0885,2026-05-01,Software Issue,P4 Low,48,9.28,No,Closed
+TKT1529,2026-05-01,Software Issue,P2 High,8,5.31,No,Closed
+TKT1900,2026-05-01,Hardware,P2 High,8,7.91,No,Closed
+TKT0219,2026-05-02,Login & Access,P2 High,8,9.68,Yes,Closed
+TKT0233,2026-05-02,Software Issue,P4 Low,48,51.79,Yes,Closed
+TKT0258,2026-05-02,Hardware,P4 Low,48,34.35,No,Closed
+TKT0437,2026-05-02,Login & Access,P1 Critical,4,5.15,Yes,Closed
+TKT0504,2026-05-02,Software Issue,P2 High,8,9.07,Yes,Closed
+TKT0724,2026-05-02,Network,P4 Low,48,23.85,No,Closed
+TKT0828,2026-05-02,Network,P2 High,8,9.17,Yes,Closed
+TKT0936,2026-05-02,Login & Access,P2 High,8,13.86,Yes,Closed
+TKT0940,2026-05-02,Software Issue,P3 Medium,24,15.72,No,Closed
+TKT0973,2026-05-02,Login & Access,P2 High,8,10.9,Yes,Closed
+TKT1146,2026-05-02,Network,P3 Medium,24,23.77,No,Closed
+TKT1164,2026-05-02,Login & Access,P4 Low,48,0.5,No,Closed
+TKT1205,2026-05-02,Software Issue,P2 High,8,6.98,No,Closed
+TKT1273,2026-05-02,Network,P4 Low,48,29.77,No,Closed
+TKT1455,2026-05-02,Software Issue,P3 Medium,24,11.67,No,Closed
+TKT1473,2026-05-02,Login & Access,P2 High,8,4.68,No,Closed
+TKT1586,2026-05-02,Login & Access,P3 Medium,24,,No,Open
+TKT1624,2026-05-02,Network,P3 Medium,24,20.45,No,Closed
+TKT0282,2026-05-03,Hardware,P4 Low,48,,Yes,Open
+TKT0749,2026-05-03,Email & Collaboration,P4 Low,48,52.63,Yes,Closed
+TKT0809,2026-05-03,Network,P3 Medium,24,,No,Open
+TKT0831,2026-05-03,Network,P3 Medium,24,18.4,No,Closed
+TKT1418,2026-05-03,Email & Collaboration,P2 High,8,0.5,No,Closed
+TKT1870,2026-05-03,Software Issue,P4 Low,48,17.36,No,Closed
+TKT1874,2026-05-03,Software Issue,P4 Low,48,62.96,Yes,Closed
+TKT1886,2026-05-03,Email & Collaboration,P3 Medium,24,20.22,No,Closed
+TKT0206,2026-05-04,Email & Collaboration,P2 High,8,4.58,No,Closed
+TKT0272,2026-05-04,Software Issue,P4 Low,48,57.81,Yes,Closed
+TKT0336,2026-05-04,Network,P2 High,8,2.46,No,Closed
+TKT0424,2026-05-04,Login & Access,P3 Medium,24,9.29,No,Closed
+TKT0469,2026-05-04,Network,P1 Critical,4,3.26,No,Closed
+TKT0513,2026-05-04,Login & Access,P2 High,8,9.61,Yes,Closed
+TKT0560,2026-05-04,Email & Collaboration,P2 High,8,6.59,No,Closed
+TKT0689,2026-05-04,Email & Collaboration,P3 Medium,24,28.62,Yes,Closed
+TKT0708,2026-05-04,Login & Access,P4 Low,48,16.06,No,Closed
+TKT0806,2026-05-04,Email & Collaboration,P3 Medium,24,31.17,Yes,Closed
+TKT0910,2026-05-04,Network,P4 Low,48,17.33,No,Closed
+TKT1048,2026-05-04,Login & Access,P2 High,8,6.31,No,Closed
+TKT1141,2026-05-04,Network,P1 Critical,4,4.78,Yes,Closed
+TKT1159,2026-05-04,Software Issue,P4 Low,48,31.21,No,Closed
+TKT1514,2026-05-04,Network,P3 Medium,24,22.64,No,Closed
+TKT1532,2026-05-04,Login & Access,P3 Medium,24,24.3,Yes,Closed
+TKT1805,2026-05-04,Network,P4 Low,48,57.92,Yes,Closed
+TKT1993,2026-05-04,Hardware,P3 Medium,24,24.06,Yes,Closed
+TKT0097,2026-05-05,Software Issue,P3 Medium,24,27.63,Yes,Closed
+TKT0428,2026-05-05,Email & Collaboration,P3 Medium,24,2.04,No,Closed
+TKT0878,2026-05-05,Software Issue,P2 High,8,0.5,No,Closed
+TKT1172,2026-05-05,Network,P2 High,8,6.97,No,Closed
+TKT1331,2026-05-05,Login & Access,P3 Medium,24,10.01,No,Closed
+TKT1557,2026-05-05,Hardware,P4 Low,48,50.5,Yes,Closed
+TKT1782,2026-05-05,Software Issue,P2 High,8,1.68,No,Closed
+TKT0245,2026-05-06,Hardware,P2 High,8,9.47,Yes,Closed
+TKT0572,2026-05-06,Software Issue,P3 Medium,24,2.08,No,Closed
+TKT0834,2026-05-06,Software Issue,P1 Critical,4,3.92,No,Closed
+TKT1061,2026-05-06,Hardware,P3 Medium,24,20.29,No,Closed
+TKT1073,2026-05-06,Software Issue,P4 Low,48,54.65,Yes,Closed
+TKT1090,2026-05-06,Hardware,P3 Medium,24,27.28,Yes,Closed
+TKT1345,2026-05-06,Hardware,P4 Low,48,19.31,No,Closed
+TKT1441,2026-05-06,Email & Collaboration,P3 Medium,24,11.78,No,Closed
+TKT1693,2026-05-06,Hardware,P2 High,8,2.58,No,Closed
+TKT0244,2026-05-07,Email & Collaboration,P4 Low,48,20.4,No,Closed
+TKT0465,2026-05-07,Login & Access,P4 Low,48,39.84,No,Closed
+TKT0939,2026-05-07,Email & Collaboration,P1 Critical,4,2.57,No,Closed
+TKT0988,2026-05-07,Software Issue,P3 Medium,24,26.22,Yes,Closed
+TKT1079,2026-05-07,Hardware,P3 Medium,24,23.57,No,Closed
+TKT1566,2026-05-07,Login & Access,P4 Low,48,46.8,No,Closed
+TKT0497,2026-05-08,Email & Collaboration,P3 Medium,24,24.63,Yes,Closed
+TKT0554,2026-05-08,Network,P4 Low,48,26.97,No,Closed
+TKT0633,2026-05-08,Software Issue,P4 Low,48,30.86,No,Closed
+TKT0662,2026-05-08,Login & Access,P4 Low,48,28.69,No,Closed
+TKT0857,2026-05-08,Login & Access,P3 Medium,24,10.75,No,Closed
+TKT0883,2026-05-08,Email & Collaboration,P4 Low,48,44.34,No,Closed
+TKT1356,2026-05-08,Login & Access,P4 Low,48,27.18,No,Closed
+TKT1459,2026-05-08,Hardware,P3 Medium,24,20.38,No,Closed
+TKT1728,2026-05-08,Software Issue,P3 Medium,24,17.31,No,Closed
+TKT1844,2026-05-08,Software Issue,P4 Low,48,38.04,No,Closed
+TKT1999,2026-05-08,Software Issue,P2 High,8,8.54,Yes,Closed
+TKT0175,2026-05-09,Hardware,P4 Low,48,22.99,No,Closed
+TKT0209,2026-05-09,Login & Access,P2 High,8,,No,Open
+TKT0262,2026-05-09,Software Issue,P2 High,8,8.99,Yes,Closed
+TKT0267,2026-05-09,Software Issue,P1 Critical,4,1.47,No,Closed
+TKT0340,2026-05-09,Software Issue,P3 Medium,24,18.22,No,Closed
+TKT0874,2026-05-09,Login & Access,P4 Low,48,55.2,Yes,Closed
+TKT0949,2026-05-09,Email & Collaboration,P3 Medium,24,11.64,No,Closed
+TKT1284,2026-05-09,Hardware,P4 Low,48,38.57,No,Closed
+TKT1361,2026-05-09,Network,P3 Medium,24,18.5,No,Closed
+TKT1575,2026-05-09,Email & Collaboration,P2 High,8,7.31,No,Closed
+TKT1857,2026-05-09,Network,P3 Medium,24,22.19,No,Closed
+TKT0254,2026-05-10,Software Issue,P1 Critical,4,4.73,Yes,Closed
+TKT0422,2026-05-10,Login & Access,P1 Critical,4,2.92,No,Closed
+TKT0509,2026-05-10,Software Issue,P3 Medium,24,21.57,No,Closed
+TKT0584,2026-05-10,Hardware,P2 High,8,14.56,Yes,Closed
+TKT0991,2026-05-10,Email & Collaboration,P4 Low,48,35.91,No,Closed
+TKT1777,2026-05-10,Login & Access,P2 High,8,9.83,Yes,Closed
+TKT1819,2026-05-10,Software Issue,P3 Medium,24,19.92,No,Closed
+TKT1894,2026-05-10,Software Issue,P3 Medium,24,17.43,No,Closed
+TKT0125,2026-05-11,Hardware,P3 Medium,24,26.69,Yes,Closed
+TKT0173,2026-05-11,Login & Access,P1 Critical,4,5.29,Yes,Closed
+TKT0357,2026-05-11,Login & Access,P2 High,8,,No,Open
+TKT0812,2026-05-11,Software Issue,P4 Low,48,40.39,No,Closed
+TKT0900,2026-05-11,Hardware,P4 Low,48,18.56,No,Closed
+TKT1542,2026-05-11,Hardware,P3 Medium,24,20.53,No,Closed
+TKT1548,2026-05-11,Software Issue,P3 Medium,24,38.0,Yes,Closed
+TKT1736,2026-05-11,Login & Access,P2 High,8,7.71,No,Closed
+TKT1927,2026-05-11,Network,P4 Low,48,,Yes,Open
+TKT0004,2026-05-12,Software Issue,P3 Medium,24,25.99,Yes,Closed
+TKT0169,2026-05-12,Login & Access,P3 Medium,24,38.4,Yes,Closed
+TKT0372,2026-05-12,Login & Access,P2 High,8,4.07,No,Closed
+TKT0786,2026-05-12,Hardware,P4 Low,48,40.28,No,Closed
+TKT0958,2026-05-12,Hardware,P1 Critical,4,3.89,No,Closed
+TKT0981,2026-05-12,Network,P3 Medium,24,23.64,No,Closed
+TKT1127,2026-05-12,Software Issue,P4 Low,48,26.93,No,Closed
+TKT1131,2026-05-12,Login & Access,P4 Low,48,13.39,No,Closed
+TKT1171,2026-05-12,Hardware,P1 Critical,4,2.95,No,Closed
+TKT1487,2026-05-12,Email & Collaboration,P4 Low,48,,No,Open
+TKT1527,2026-05-12,Hardware,P1 Critical,4,3.37,No,Closed
+TKT1567,2026-05-12,Login & Access,P3 Medium,24,38.43,Yes,Closed
+TKT1682,2026-05-12,Software Issue,P3 Medium,24,,No,Open
+TKT1684,2026-05-12,Hardware,P3 Medium,24,7.87,No,Closed
+TKT1773,2026-05-12,Hardware,P3 Medium,24,14.13,No,Closed
+TKT1838,2026-05-12,Email & Collaboration,P2 High,8,8.42,Yes,Closed
+TKT1987,2026-05-12,Hardware,P3 Medium,24,6.8,No,Closed
+TKT0281,2026-05-13,Hardware,P3 Medium,24,13.18,No,Closed
+TKT0303,2026-05-13,Hardware,P2 High,8,11.7,Yes,Closed
+TKT0309,2026-05-13,Network,P3 Medium,24,,No,Open
+TKT0386,2026-05-13,Software Issue,P1 Critical,4,1.39,No,Closed
+TKT0399,2026-05-13,Email & Collaboration,P4 Low,48,62.05,Yes,Closed
+TKT0535,2026-05-13,Hardware,P3 Medium,24,22.23,No,Closed
+TKT0595,2026-05-13,Network,P2 High,8,4.84,No,Closed
+TKT0896,2026-05-13,Login & Access,P1 Critical,4,2.26,No,Closed
+TKT0902,2026-05-13,Software Issue,P1 Critical,4,3.29,No,Closed
+TKT1395,2026-05-13,Software Issue,P4 Low,48,,No,Open
+TKT1428,2026-05-13,Software Issue,P4 Low,48,15.34,No,Closed
+TKT1430,2026-05-13,Email & Collaboration,P2 High,8,10.15,Yes,Closed
+TKT1558,2026-05-13,Hardware,P2 High,8,1.28,No,Closed
+TKT1846,2026-05-13,Hardware,P1 Critical,4,1.69,No,Closed
+TKT1852,2026-05-13,Email & Collaboration,P2 High,8,3.52,No,Closed
+TKT0128,2026-05-14,Software Issue,P3 Medium,24,8.82,No,Closed
+TKT0563,2026-05-14,Software Issue,P2 High,8,11.48,Yes,Closed
+TKT0697,2026-05-14,Login & Access,P2 High,8,5.53,No,Closed
+TKT0775,2026-05-14,Software Issue,P3 Medium,24,14.42,No,Closed
+TKT0827,2026-05-14,Hardware,P3 Medium,24,32.42,Yes,Closed
+TKT1237,2026-05-14,Network,P2 High,8,4.96,No,Closed
+TKT1729,2026-05-14,Hardware,P3 Medium,24,0.5,No,Closed
+TKT1890,2026-05-14,Login & Access,P1 Critical,4,1.76,No,Closed
+TKT0306,2026-05-15,Login & Access,P3 Medium,24,0.64,No,Closed
+TKT0470,2026-05-15,Software Issue,P3 Medium,24,24.64,Yes,Closed
+TKT0604,2026-05-15,Network,P2 High,8,2.45,No,Closed
+TKT0654,2026-05-15,Email & Collaboration,P2 High,8,15.99,Yes,Closed
+TKT0694,2026-05-15,Email & Collaboration,P2 High,8,5.15,No,Closed
+TKT0713,2026-05-15,Software Issue,P3 Medium,24,25.89,Yes,Closed
+TKT1369,2026-05-15,Software Issue,P4 Low,48,53.67,Yes,Closed
+TKT1515,2026-05-15,Network,P2 High,8,10.74,Yes,Closed
+TKT1666,2026-05-15,Hardware,P4 Low,48,5.53,No,Closed
+TKT1747,2026-05-15,Software Issue,P4 Low,48,24.94,No,Closed
+TKT0235,2026-05-16,Login & Access,P3 Medium,24,30.88,Yes,Closed
+TKT0388,2026-05-16,Network,P3 Medium,24,19.69,No,Closed
+TKT0594,2026-05-16,Software Issue,P2 High,8,6.22,No,Closed
+TKT0630,2026-05-16,Login & Access,P3 Medium,24,,No,Open
+TKT0686,2026-05-16,Login & Access,P1 Critical,4,2.81,No,Closed
+TKT0922,2026-05-16,Hardware,P2 High,8,5.77,No,Closed
+TKT1033,2026-05-16,Hardware,P3 Medium,24,6.38,No,Closed
+TKT1224,2026-05-16,Login & Access,P2 High,8,12.57,Yes,Closed
+TKT1329,2026-05-16,Email & Collaboration,P2 High,8,13.12,Yes,Closed
+TKT1594,2026-05-16,Network,P2 High,8,6.23,No,Closed
+TKT1752,2026-05-16,Software Issue,P2 High,8,9.01,Yes,Closed
+TKT0048,2026-05-17,Software Issue,P3 Medium,24,,No,Open
+TKT0089,2026-05-17,Software Issue,P2 High,8,6.74,No,Closed
+TKT0448,2026-05-17,Hardware,P4 Low,48,9.96,No,Closed
+TKT0530,2026-05-17,Login & Access,P1 Critical,4,4.65,Yes,Closed
+TKT0598,2026-05-17,Login & Access,P4 Low,48,22.36,No,Closed
+TKT0725,2026-05-17,Network,P2 High,8,9.12,Yes,Closed
+TKT0867,2026-05-17,Email & Collaboration,P2 High,8,6.35,No,Closed
+TKT0984,2026-05-17,Email & Collaboration,P4 Low,48,62.84,Yes,Closed
+TKT1352,2026-05-17,Email & Collaboration,P2 High,8,4.61,No,Closed
+TKT1920,2026-05-17,Hardware,P3 Medium,24,13.41,No,Closed
+TKT1973,2026-05-17,Network,P3 Medium,24,10.59,No,Closed
+TKT0055,2026-05-18,Email & Collaboration,P3 Medium,24,20.45,No,Closed
+TKT0252,2026-05-18,Login & Access,P2 High,8,7.17,No,Closed
+TKT0629,2026-05-18,Hardware,P3 Medium,24,7.32,No,Closed
+TKT0914,2026-05-18,Login & Access,P1 Critical,4,1.45,No,Closed
+TKT1002,2026-05-18,Login & Access,P3 Medium,24,18.24,No,Closed
+TKT1339,2026-05-18,Email & Collaboration,P3 Medium,24,34.64,Yes,Closed
+TKT1484,2026-05-18,Network,P3 Medium,24,21.97,No,Closed
+TKT1791,2026-05-18,Network,P3 Medium,24,26.44,Yes,Closed
+TKT1915,2026-05-18,Email & Collaboration,P4 Low,48,7.94,No,Closed
+TKT0031,2026-05-19,Hardware,P2 High,8,,No,Open
+TKT0134,2026-05-19,Login & Access,P3 Medium,24,23.6,No,Closed
+TKT0551,2026-05-19,Email & Collaboration,P3 Medium,24,21.68,No,Closed
+TKT0673,2026-05-19,Login & Access,P1 Critical,4,3.03,No,Closed
+TKT0785,2026-05-19,Network,P4 Low,48,19.38,No,Closed
+TKT0818,2026-05-19,Network,P2 High,8,2.17,No,Closed
+TKT0967,2026-05-19,Hardware,P3 Medium,24,,No,Open
+TKT1446,2026-05-19,Network,P1 Critical,4,1.71,No,Closed
+TKT1482,2026-05-19,Network,P3 Medium,24,7.25,No,Closed
+TKT1971,2026-05-19,Software Issue,P3 Medium,24,9.92,No,Closed
+TKT0020,2026-05-20,Software Issue,P2 High,8,9.86,Yes,Closed
+TKT0103,2026-05-20,Login & Access,P3 Medium,24,17.46,No,Closed
+TKT0143,2026-05-20,Hardware,P3 Medium,24,14.23,No,Closed
+TKT0243,2026-05-20,Software Issue,P1 Critical,4,4.91,Yes,Closed
+TKT0378,2026-05-20,Hardware,P4 Low,48,51.92,Yes,Closed
+TKT0442,2026-05-20,Hardware,P1 Critical,4,4.22,Yes,Closed
+TKT0681,2026-05-20,Email & Collaboration,P4 Low,48,41.96,No,Closed
+TKT0699,2026-05-20,Login & Access,P2 High,8,4.66,No,Closed
+TKT1017,2026-05-20,Login & Access,P4 Low,48,22.82,No,Closed
+TKT1046,2026-05-20,Email & Collaboration,P4 Low,48,40.71,No,Closed
+TKT1214,2026-05-20,Hardware,P4 Low,48,52.18,Yes,Closed
+TKT1297,2026-05-20,Login & Access,P2 High,8,3.94,No,Closed
+TKT1499,2026-05-20,Hardware,P4 Low,48,41.79,No,Closed
+TKT1778,2026-05-20,Software Issue,P1 Critical,4,1.52,No,Closed
+TKT1807,2026-05-20,Software Issue,P4 Low,48,0.5,No,Closed
+TKT0012,2026-05-21,Login & Access,P2 High,8,10.19,Yes,Closed
+TKT0423,2026-05-21,Login & Access,P2 High,8,3.36,No,Closed
+TKT0714,2026-05-21,Login & Access,P1 Critical,4,3.47,No,Closed
+TKT0847,2026-05-21,Login & Access,P1 Critical,4,4.56,Yes,Closed
+TKT1282,2026-05-21,Hardware,P3 Medium,24,20.16,No,Closed
+TKT1283,2026-05-21,Network,P4 Low,48,33.29,No,Closed
+TKT1576,2026-05-21,Network,P3 Medium,24,20.47,No,Closed
+TKT0287,2026-05-22,Login & Access,P3 Medium,24,23.37,No,Closed
+TKT0323,2026-05-22,Software Issue,P2 High,8,2.29,No,Closed
+TKT0404,2026-05-22,Email & Collaboration,P1 Critical,4,3.88,No,Closed
+TKT0740,2026-05-22,Hardware,P3 Medium,24,,No,Open
+TKT0743,2026-05-22,Hardware,P2 High,8,14.74,Yes,Closed
+TKT1021,2026-05-22,Hardware,P2 High,8,,Yes,Open
+TKT1032,2026-05-22,Email & Collaboration,P3 Medium,24,14.79,No,Closed
+TKT1338,2026-05-22,Software Issue,P4 Low,48,46.77,No,Closed
+TKT1486,2026-05-22,Network,P3 Medium,24,12.72,No,Closed
+TKT1676,2026-05-22,Hardware,P4 Low,48,23.72,No,Closed
+TKT1740,2026-05-22,Software Issue,P3 Medium,24,25.2,Yes,Closed
+TKT1887,2026-05-22,Login & Access,P1 Critical,4,3.24,No,Closed
+TKT1913,2026-05-22,Software Issue,P1 Critical,4,2.84,No,Closed
+TKT1957,2026-05-22,Hardware,P3 Medium,24,17.41,No,Closed
+TKT0142,2026-05-23,Software Issue,P3 Medium,24,23.58,No,Closed
+TKT0588,2026-05-23,Hardware,P4 Low,48,0.5,No,Closed
+TKT0605,2026-05-23,Email & Collaboration,P3 Medium,24,25.62,Yes,Closed
+TKT1008,2026-05-23,Hardware,P4 Low,48,18.58,No,Closed
+TKT1181,2026-05-23,Login & Access,P3 Medium,24,2.81,No,Closed
+TKT1411,2026-05-23,Hardware,P1 Critical,4,,Yes,Open
+TKT1456,2026-05-23,Email & Collaboration,P3 Medium,24,0.5,No,Closed
+TKT1908,2026-05-23,Hardware,P1 Critical,4,0.5,No,Closed
+TKT0288,2026-05-24,Login & Access,P3 Medium,24,11.35,No,Closed
+TKT0345,2026-05-24,Login & Access,P2 High,8,5.11,No,Closed
+TKT0446,2026-05-24,Email & Collaboration,P2 High,8,7.81,No,Closed
+TKT0537,2026-05-24,Login & Access,P1 Critical,4,4.22,Yes,Closed
+TKT0717,2026-05-24,Software Issue,P3 Medium,24,33.75,Yes,Closed
+TKT0947,2026-05-24,Software Issue,P3 Medium,24,26.18,Yes,Closed
+TKT0950,2026-05-24,Login & Access,P2 High,8,9.29,Yes,Closed
+TKT1189,2026-05-24,Software Issue,P4 Low,48,18.62,No,Closed
+TKT1254,2026-05-24,Network,P2 High,8,9.3,Yes,Closed
+TKT1294,2026-05-24,Hardware,P3 Medium,24,23.55,No,Closed
+TKT1525,2026-05-24,Hardware,P3 Medium,24,34.03,Yes,Closed
+TKT1769,2026-05-24,Network,P2 High,8,11.37,Yes,Closed
+TKT0355,2026-05-25,Software Issue,P4 Low,48,16.87,No,Closed
+TKT0611,2026-05-25,Login & Access,P2 High,8,7.88,No,Closed
+TKT0663,2026-05-25,Login & Access,P4 Low,48,,No,Open
+TKT0841,2026-05-25,Network,P3 Medium,24,,No,Open
+TKT1194,2026-05-25,Login & Access,P3 Medium,24,11.37,No,Closed
+TKT1291,2026-05-25,Email & Collaboration,P4 Low,48,38.66,No,Closed
+TKT1815,2026-05-25,Login & Access,P3 Medium,24,13.82,No,Closed
+TKT1978,2026-05-25,Network,P2 High,8,1.73,No,Closed
+TKT1991,2026-05-25,Software Issue,P2 High,8,9.77,Yes,Closed
+TKT0065,2026-05-26,Hardware,P3 Medium,24,33.9,Yes,Closed
+TKT0836,2026-05-26,Network,P3 Medium,24,16.33,No,Closed
+TKT0871,2026-05-26,Login & Access,P2 High,8,3.63,No,Closed
+TKT1040,2026-05-26,Hardware,P3 Medium,24,4.65,No,Closed
+TKT1111,2026-05-26,Software Issue,P3 Medium,24,24.44,Yes,Closed
+TKT1226,2026-05-26,Login & Access,P2 High,8,11.9,Yes,Closed
+TKT1303,2026-05-26,Email & Collaboration,P4 Low,48,,No,Open
+TKT1376,2026-05-26,Login & Access,P4 Low,48,7.17,No,Closed
+TKT1551,2026-05-26,Network,P3 Medium,24,29.51,Yes,Closed
+TKT1636,2026-05-26,Email & Collaboration,P2 High,8,8.03,Yes,Closed
+TKT1638,2026-05-26,Software Issue,P2 High,8,1.48,No,Closed
+TKT1839,2026-05-26,Login & Access,P2 High,8,9.34,Yes,Closed
+TKT1873,2026-05-26,Software Issue,P3 Medium,24,24.07,Yes,Closed
+TKT1889,2026-05-26,Login & Access,P3 Medium,24,22.7,No,Closed
+TKT0073,2026-05-27,Network,P1 Critical,4,3.92,No,Closed
+TKT0141,2026-05-27,Login & Access,P2 High,8,0.5,No,Closed
+TKT0164,2026-05-27,Login & Access,P2 High,8,5.2,No,Closed
+TKT0307,2026-05-27,Email & Collaboration,P4 Low,48,38.59,No,Closed
+TKT0380,2026-05-27,Software Issue,P3 Medium,24,27.74,Yes,Closed
+TKT0517,2026-05-27,Software Issue,P3 Medium,24,20.39,No,Closed
+TKT0804,2026-05-27,Software Issue,P4 Low,48,27.92,No,Closed
+TKT1672,2026-05-27,Software Issue,P3 Medium,24,20.63,No,Closed
+TKT1746,2026-05-27,Email & Collaboration,P2 High,8,6.39,No,Closed
+TKT1833,2026-05-27,Login & Access,P3 Medium,24,18.63,No,Closed
+TKT1995,2026-05-27,Login & Access,P3 Medium,24,20.22,No,Closed
+TKT0113,2026-05-28,Login & Access,P2 High,8,0.5,No,Closed
+TKT0214,2026-05-28,Network,P4 Low,48,0.5,No,Closed
+TKT0820,2026-05-28,Hardware,P2 High,8,9.01,Yes,Closed
+TKT0824,2026-05-28,Software Issue,P4 Low,48,6.42,No,Closed
+TKT1088,2026-05-28,Software Issue,P1 Critical,4,2.95,No,Closed
+TKT1104,2026-05-28,Software Issue,P3 Medium,24,14.54,No,Closed
+TKT1107,2026-05-28,Network,P3 Medium,24,3.63,No,Closed
+TKT1145,2026-05-28,Login & Access,P2 High,8,2.96,No,Closed
+TKT1439,2026-05-28,Hardware,P1 Critical,4,1.26,No,Closed
+TKT1443,2026-05-28,Software Issue,P3 Medium,24,,No,Open
+TKT1721,2026-05-28,Login & Access,P4 Low,48,9.57,No,Closed
+TKT0510,2026-05-29,Hardware,P4 Low,48,23.25,No,Closed
+TKT0657,2026-05-29,Login & Access,P3 Medium,24,9.75,No,Closed
+TKT1301,2026-05-29,Network,P4 Low,48,29.06,No,Closed
+TKT1334,2026-05-29,Network,P4 Low,48,25.48,No,Closed
+TKT1516,2026-05-29,Network,P3 Medium,24,29.38,Yes,Closed
+TKT1771,2026-05-29,Login & Access,P3 Medium,24,27.48,Yes,Closed
+TKT1888,2026-05-29,Login & Access,P2 High,8,8.85,Yes,Closed
+TKT1953,2026-05-29,Email & Collaboration,P3 Medium,24,,No,Open
+TKT1989,2026-05-29,Network,P4 Low,48,38.98,No,Closed
+TKT0067,2026-05-30,Login & Access,P1 Critical,4,,No,Open
+TKT0344,2026-05-30,Hardware,P3 Medium,24,20.77,No,Closed
+TKT0358,2026-05-30,Network,P2 High,8,,No,Open
+TKT0362,2026-05-30,Network,P3 Medium,24,9.11,No,Closed
+TKT0396,2026-05-30,Software Issue,P4 Low,48,14.1,No,Closed
+TKT0527,2026-05-30,Network,P3 Medium,24,12.87,No,Closed
+TKT0770,2026-05-30,Login & Access,P3 Medium,24,20.71,No,Closed
+TKT1326,2026-05-30,Software Issue,P3 Medium,24,18.95,No,Closed
+TKT1333,2026-05-30,Login & Access,P4 Low,48,30.84,No,Closed
+TKT1373,2026-05-30,Email & Collaboration,P4 Low,48,9.38,No,Closed
+TKT1403,2026-05-30,Email & Collaboration,P4 Low,48,50.87,Yes,Closed
+TKT1466,2026-05-30,Network,P2 High,8,3.16,No,Closed
+TKT1681,2026-05-30,Login & Access,P3 Medium,24,37.57,Yes,Closed
+TKT1717,2026-05-30,Software Issue,P2 High,8,11.96,Yes,Closed
+TKT1775,2026-05-30,Hardware,P3 Medium,24,29.56,Yes,Closed
+TKT1970,2026-05-30,Network,P2 High,8,6.76,No,Closed
+TKT0186,2026-05-31,Login & Access,P3 Medium,24,16.32,No,Closed
+TKT0213,2026-05-31,Hardware,P2 High,8,,No,Open
+TKT0232,2026-05-31,Software Issue,P2 High,8,10.6,Yes,Closed
+TKT0286,2026-05-31,Software Issue,P4 Low,48,71.29,Yes,Closed
+TKT0313,2026-05-31,Network,P2 High,8,5.75,No,Closed
+TKT0412,2026-05-31,Software Issue,P4 Low,48,31.75,No,Closed
+TKT0840,2026-05-31,Network,P2 High,8,0.5,No,Closed
+TKT0976,2026-05-31,Software Issue,P2 High,8,13.94,Yes,Closed
+TKT1153,2026-05-31,Login & Access,P4 Low,48,24.84,No,Closed
+TKT1247,2026-05-31,Software Issue,P4 Low,48,11.04,No,Closed
+TKT1340,2026-05-31,Login & Access,P3 Medium,24,22.49,No,Closed
+TKT1383,2026-05-31,Hardware,P4 Low,48,14.82,No,Closed
+TKT1396,2026-05-31,Network,P3 Medium,24,5.28,No,Closed
+TKT1427,2026-05-31,Login & Access,P2 High,8,,Yes,Open
+TKT1507,2026-05-31,Login & Access,P4 Low,48,48.51,Yes,Closed
+TKT1563,2026-05-31,Email & Collaboration,P3 Medium,24,28.22,Yes,Closed
+TKT1627,2026-05-31,Software Issue,P2 High,8,8.22,Yes,Closed
+TKT1749,2026-05-31,Hardware,P1 Critical,4,4.25,Yes,Closed
+TKT0008,2026-06-01,Hardware,P3 Medium,24,23.76,No,Closed
+TKT0011,2026-06-01,Network,P2 High,8,6.21,No,Closed
+TKT0014,2026-06-01,Login & Access,P3 Medium,24,30.4,Yes,Closed
+TKT0104,2026-06-01,Hardware,P2 High,8,0.62,No,Closed
+TKT0256,2026-06-01,Software Issue,P2 High,8,6.76,No,Closed
+TKT0269,2026-06-01,Software Issue,P3 Medium,24,7.51,No,Closed
+TKT0275,2026-06-01,Login & Access,P4 Low,48,23.35,No,Closed
+TKT0325,2026-06-01,Network,P4 Low,48,31.91,No,Closed
+TKT0457,2026-06-01,Software Issue,P3 Medium,24,29.3,Yes,Closed
+TKT0656,2026-06-01,Software Issue,P1 Critical,4,2.95,No,Closed
+TKT0782,2026-06-01,Login & Access,P2 High,8,15.95,Yes,Closed
+TKT1031,2026-06-01,Email & Collaboration,P4 Low,48,26.67,No,Closed
+TKT1049,2026-06-01,Network,P4 Low,48,33.08,No,Closed
+TKT1177,2026-06-01,Software Issue,P2 High,8,11.36,Yes,Closed
+TKT1569,2026-06-01,Software Issue,P2 High,8,5.58,No,Closed
+TKT1942,2026-06-01,Login & Access,P3 Medium,24,38.12,Yes,Closed
+TKT1121,2026-06-02,Email & Collaboration,P3 Medium,24,18.82,No,Closed
+TKT1128,2026-06-02,Network,P2 High,8,,Yes,Open
+TKT1167,2026-06-02,Email & Collaboration,P3 Medium,24,19.72,No,Closed
+TKT1248,2026-06-02,Network,P4 Low,48,,No,Open
+TKT1330,2026-06-02,Network,P4 Low,48,16.82,No,Closed
+TKT1701,2026-06-02,Login & Access,P4 Low,48,26.51,No,Closed
+TKT1977,2026-06-02,Software Issue,P3 Medium,24,14.6,No,Closed
+TKT0072,2026-06-03,Hardware,P3 Medium,24,13.39,No,Closed
+TKT0108,2026-06-03,Hardware,P2 High,8,11.78,Yes,Closed
+TKT0198,2026-06-03,Hardware,P3 Medium,24,18.27,No,Closed
+TKT0236,2026-06-03,Software Issue,P3 Medium,24,20.12,No,Closed
+TKT0968,2026-06-03,Email & Collaboration,P2 High,8,6.16,No,Closed
+TKT1152,2026-06-03,Network,P2 High,8,6.31,No,Closed
+TKT1169,2026-06-03,Software Issue,P4 Low,48,45.4,No,Closed
+TKT1213,2026-06-03,Network,P3 Medium,24,14.98,No,Closed
+TKT1472,2026-06-03,Hardware,P4 Low,48,19.37,No,Closed
+TKT1485,2026-06-03,Login & Access,P3 Medium,24,20.98,No,Closed
+TKT1520,2026-06-03,Software Issue,P3 Medium,24,16.38,No,Closed
+TKT1849,2026-06-03,Login & Access,P3 Medium,24,13.08,No,Closed
+TKT1951,2026-06-03,Software Issue,P2 High,8,5.4,No,Closed
+TKT0257,2026-06-04,Network,P2 High,8,0.5,No,Closed
+TKT0638,2026-06-04,Software Issue,P3 Medium,24,23.46,No,Closed
+TKT1179,2026-06-04,Software Issue,P4 Low,48,6.84,No,Closed
+TKT1225,2026-06-04,Hardware,P2 High,8,9.41,Yes,Closed
+TKT1404,2026-06-04,Network,P2 High,8,6.84,No,Closed
+TKT1600,2026-06-04,Email & Collaboration,P2 High,8,4.64,No,Closed
+TKT1912,2026-06-04,Software Issue,P3 Medium,24,45.3,Yes,Closed
+TKT0319,2026-06-05,Login & Access,P3 Medium,24,15.64,No,Closed
+TKT0330,2026-06-05,Login & Access,P3 Medium,24,23.73,No,Closed
+TKT0703,2026-06-05,Network,P3 Medium,24,38.66,Yes,Closed
+TKT0851,2026-06-05,Network,P3 Medium,24,32.93,Yes,Closed
+TKT0858,2026-06-05,Login & Access,P3 Medium,24,33.2,Yes,Closed
+TKT1144,2026-06-05,Login & Access,P3 Medium,24,11.02,No,Closed
+TKT1305,2026-06-05,Software Issue,P3 Medium,24,16.29,No,Closed
+TKT1357,2026-06-05,Hardware,P3 Medium,24,,No,Open
+TKT1438,2026-06-05,Software Issue,P3 Medium,24,1.91,No,Closed
+TKT1440,2026-06-05,Email & Collaboration,P3 Medium,24,28.36,Yes,Closed
+TKT1592,2026-06-05,Software Issue,P4 Low,48,46.63,No,Closed
+TKT0024,2026-06-06,Software Issue,P4 Low,48,36.3,No,Closed
+TKT0115,2026-06-06,Email & Collaboration,P3 Medium,24,,No,Open
+TKT0419,2026-06-06,Login & Access,P3 Medium,24,13.72,No,Closed
+TKT0678,2026-06-06,Login & Access,P3 Medium,24,20.59,No,Closed
+TKT0723,2026-06-06,Email & Collaboration,P3 Medium,24,11.37,No,Closed
+TKT1186,2026-06-06,Network,P4 Low,48,34.15,No,Closed
+TKT1290,2026-06-06,Login & Access,P3 Medium,24,5.62,No,Closed
+TKT1382,2026-06-06,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT1412,2026-06-06,Login & Access,P2 High,8,11.08,Yes,Closed
+TKT1607,2026-06-06,Login & Access,P3 Medium,24,23.52,No,Closed
+TKT1772,2026-06-06,Hardware,P4 Low,48,20.71,No,Closed
+TKT1883,2026-06-06,Software Issue,P3 Medium,24,24.23,Yes,Closed
+TKT1968,2026-06-06,Network,P4 Low,48,42.65,No,Closed
+TKT0022,2026-06-07,Software Issue,P3 Medium,24,35.45,Yes,Closed
+TKT0706,2026-06-07,Software Issue,P3 Medium,24,22.39,No,Closed
+TKT0895,2026-06-07,Login & Access,P3 Medium,24,28.67,Yes,Closed
+TKT1480,2026-06-07,Login & Access,P3 Medium,24,20.02,No,Closed
+TKT1885,2026-06-07,Network,P2 High,8,4.61,No,Closed
+TKT1928,2026-06-07,Login & Access,P3 Medium,24,42.99,Yes,Closed
+TKT0003,2026-06-08,Software Issue,P1 Critical,4,5.23,Yes,Closed
+TKT0231,2026-06-08,Hardware,P4 Low,48,50.96,Yes,Closed
+TKT0379,2026-06-08,Login & Access,P2 High,8,6.67,No,Closed
+TKT0460,2026-06-08,Login & Access,P3 Medium,24,14.21,No,Closed
+TKT0575,2026-06-08,Network,P4 Low,48,40.96,No,Closed
+TKT0854,2026-06-08,Login & Access,P4 Low,48,35.61,No,Closed
+TKT0928,2026-06-08,Login & Access,P3 Medium,24,3.92,No,Closed
+TKT1106,2026-06-08,Hardware,P4 Low,48,13.93,No,Closed
+TKT1113,2026-06-08,Login & Access,P3 Medium,24,22.43,No,Closed
+TKT1367,2026-06-08,Hardware,P2 High,8,9.75,Yes,Closed
+TKT1754,2026-06-08,Login & Access,P3 Medium,24,34.78,Yes,Closed
+TKT1824,2026-06-08,Network,P3 Medium,24,17.14,No,Closed
+TKT0042,2026-06-09,Email & Collaboration,P3 Medium,24,11.99,No,Closed
+TKT0094,2026-06-09,Software Issue,P3 Medium,24,30.25,Yes,Closed
+TKT0147,2026-06-09,Network,P1 Critical,4,0.5,No,Closed
+TKT0684,2026-06-09,Software Issue,P4 Low,48,17.74,No,Closed
+TKT0710,2026-06-09,Hardware,P3 Medium,24,6.29,No,Closed
+TKT0730,2026-06-09,Login & Access,P4 Low,48,44.91,No,Closed
+TKT0769,2026-06-09,Network,P3 Medium,24,7.29,No,Closed
+TKT1060,2026-06-09,Software Issue,P2 High,8,6.71,No,Closed
+TKT1156,2026-06-09,Login & Access,P3 Medium,24,12.24,No,Closed
+TKT1219,2026-06-09,Login & Access,P4 Low,48,29.39,No,Closed
+TKT1401,2026-06-09,Software Issue,P4 Low,48,44.7,No,Closed
+TKT1535,2026-06-09,Network,P3 Medium,24,9.13,No,Closed
+TKT1669,2026-06-09,Software Issue,P3 Medium,24,,No,Open
+TKT1916,2026-06-09,Login & Access,P1 Critical,4,4.41,Yes,Closed
+TKT1955,2026-06-09,Software Issue,P3 Medium,24,24.69,Yes,Closed
+TKT2000,2026-06-09,Network,P2 High,8,9.34,Yes,Closed
+TKT0100,2026-06-10,Software Issue,P2 High,8,,No,Open
+TKT0542,2026-06-10,Network,P2 High,8,3.88,No,Closed
+TKT0587,2026-06-10,Login & Access,P3 Medium,24,12.5,No,Closed
+TKT0631,2026-06-10,Login & Access,P3 Medium,24,17.61,No,Closed
+TKT0688,2026-06-10,Network,P4 Low,48,38.7,No,Closed
+TKT0701,2026-06-10,Software Issue,P3 Medium,24,18.04,No,Closed
+TKT0755,2026-06-10,Hardware,P3 Medium,24,3.83,No,Closed
+TKT0805,2026-06-10,Hardware,P3 Medium,24,34.33,Yes,Closed
+TKT0934,2026-06-10,Network,P3 Medium,24,25.04,Yes,Closed
+TKT0997,2026-06-10,Hardware,P2 High,8,10.95,Yes,Closed
+TKT1023,2026-06-10,Network,P3 Medium,24,25.57,Yes,Closed
+TKT1024,2026-06-10,Login & Access,P2 High,8,1.81,No,Closed
+TKT1201,2026-06-10,Email & Collaboration,P3 Medium,24,39.53,Yes,Closed
+TKT1384,2026-06-10,Login & Access,P4 Low,48,48.61,Yes,Closed
+TKT1410,2026-06-10,Login & Access,P4 Low,48,32.56,No,Closed
+TKT0025,2026-06-11,Login & Access,P4 Low,48,27.67,No,Closed
+TKT0068,2026-06-11,Login & Access,P2 High,8,1.11,No,Closed
+TKT0418,2026-06-11,Software Issue,P1 Critical,4,0.5,No,Closed
+TKT0528,2026-06-11,Hardware,P2 High,8,9.88,Yes,Closed
+TKT0646,2026-06-11,Hardware,P3 Medium,24,13.72,No,Closed
+TKT0861,2026-06-11,Hardware,P3 Medium,24,14.54,No,Closed
+TKT1016,2026-06-11,Network,P2 High,8,3.59,No,Closed
+TKT1022,2026-06-11,Login & Access,P3 Medium,24,,No,Open
+TKT1245,2026-06-11,Email & Collaboration,P2 High,8,,No,Open
+TKT1489,2026-06-11,Hardware,P2 High,8,2.81,No,Closed
+TKT1568,2026-06-11,Software Issue,P4 Low,48,30.84,No,Closed
+TKT1679,2026-06-11,Login & Access,P3 Medium,24,27.25,Yes,Closed
+TKT1712,2026-06-11,Software Issue,P2 High,8,10.22,Yes,Closed
+TKT1826,2026-06-11,Hardware,P3 Medium,24,20.8,No,Closed
+TKT0333,2026-06-12,Network,P4 Low,48,35.34,No,Closed
+TKT0395,2026-06-12,Login & Access,P2 High,8,5.64,No,Closed
+TKT1041,2026-06-12,Hardware,P4 Low,48,20.98,No,Closed
+TKT1065,2026-06-12,Email & Collaboration,P1 Critical,4,3.83,No,Closed
+TKT1071,2026-06-12,Hardware,P4 Low,48,37.26,No,Closed
+TKT1162,2026-06-12,Login & Access,P3 Medium,24,34.24,Yes,Closed
+TKT1204,2026-06-12,Software Issue,P4 Low,48,44.26,No,Closed
+TKT1260,2026-06-12,Software Issue,P3 Medium,24,35.85,Yes,Closed
+TKT1319,2026-06-12,Login & Access,P2 High,8,1.76,No,Closed
+TKT1374,2026-06-12,Software Issue,P1 Critical,4,0.54,No,Closed
+TKT1433,2026-06-12,Login & Access,P2 High,8,7.83,No,Closed
+TKT1872,2026-06-12,Network,P2 High,8,5.22,No,Closed
+TKT0023,2026-06-13,Hardware,P3 Medium,24,10.56,No,Closed
+TKT0110,2026-06-13,Software Issue,P2 High,8,1.01,No,Closed
+TKT0158,2026-06-13,Network,P3 Medium,24,25.17,Yes,Closed
+TKT0215,2026-06-13,Software Issue,P4 Low,48,34.25,No,Closed
+TKT0314,2026-06-13,Login & Access,P2 High,8,6.82,No,Closed
+TKT0324,2026-06-13,Login & Access,P3 Medium,24,16.48,No,Closed
+TKT0653,2026-06-13,Email & Collaboration,P2 High,8,0.5,No,Closed
+TKT0921,2026-06-13,Network,P4 Low,48,27.03,No,Closed
+TKT0965,2026-06-13,Login & Access,P3 Medium,24,11.35,No,Closed
+TKT1215,2026-06-13,Software Issue,P2 High,8,13.9,Yes,Closed
+TKT1317,2026-06-13,Software Issue,P3 Medium,24,12.01,No,Closed
+TKT1584,2026-06-13,Login & Access,P3 Medium,24,21.12,No,Closed
+TKT1663,2026-06-13,Hardware,P2 High,8,1.31,No,Closed
+TKT1705,2026-06-13,Email & Collaboration,P4 Low,48,16.25,No,Closed
+TKT0061,2026-06-14,Hardware,P2 High,8,11.64,Yes,Closed
+TKT0144,2026-06-14,Hardware,P3 Medium,24,16.99,No,Closed
+TKT0346,2026-06-14,Hardware,P3 Medium,24,24.35,Yes,Closed
+TKT0354,2026-06-14,Network,P4 Low,48,37.11,No,Closed
+TKT0484,2026-06-14,Hardware,P2 High,8,7.92,No,Closed
+TKT0558,2026-06-14,Login & Access,P3 Medium,24,34.49,Yes,Closed
+TKT1120,2026-06-14,Login & Access,P3 Medium,24,,No,Open
+TKT1197,2026-06-14,Software Issue,P4 Low,48,19.42,No,Closed
+TKT1854,2026-06-14,Email & Collaboration,P1 Critical,4,4.89,Yes,Closed
+TKT1938,2026-06-14,Hardware,P3 Medium,24,22.37,No,Closed
+TKT1988,2026-06-14,Software Issue,P2 High,8,13.04,Yes,Closed
+TKT0062,2026-06-15,Login & Access,P2 High,8,,No,Open
+TKT0074,2026-06-15,Software Issue,P3 Medium,24,18.62,No,Closed
+TKT0205,2026-06-15,Software Issue,P3 Medium,24,18.08,No,Closed
+TKT0241,2026-06-15,Hardware,P3 Medium,24,22.98,No,Closed
+TKT0382,2026-06-15,Login & Access,P1 Critical,4,,No,Open
+TKT0511,2026-06-15,Software Issue,P4 Low,48,9.59,No,Closed
+TKT0628,2026-06-15,Network,P3 Medium,24,34.73,Yes,Closed
+TKT0792,2026-06-15,Network,P3 Medium,24,23.82,No,Closed
+TKT0978,2026-06-15,Login & Access,P1 Critical,4,1.25,No,Closed
+TKT1561,2026-06-15,Software Issue,P2 High,8,5.94,No,Closed
+TKT1589,2026-06-15,Login & Access,P2 High,8,4.54,No,Closed
+TKT1633,2026-06-15,Software Issue,P2 High,8,9.76,Yes,Closed
+TKT1834,2026-06-15,Software Issue,P3 Medium,24,23.98,No,Closed
+TKT0216,2026-06-16,Network,P3 Medium,24,15.5,No,Closed
+TKT0391,2026-06-16,Hardware,P4 Low,48,36.65,No,Closed
+TKT0456,2026-06-16,Network,P2 High,8,6.93,No,Closed
+TKT0458,2026-06-16,Email & Collaboration,P2 High,8,,No,Open
+TKT0471,2026-06-16,Network,P2 High,8,0.73,No,Closed
+TKT0612,2026-06-16,Login & Access,P4 Low,48,,No,Open
+TKT0811,2026-06-16,Login & Access,P1 Critical,4,4.1,Yes,Closed
+TKT0882,2026-06-16,Software Issue,P3 Medium,24,18.63,No,Closed
+TKT0964,2026-06-16,Login & Access,P2 High,8,6.56,No,Closed
+TKT1070,2026-06-16,Software Issue,P3 Medium,24,18.74,No,Closed
+TKT1149,2026-06-16,Software Issue,P3 Medium,24,0.5,No,Closed
+TKT1327,2026-06-16,Email & Collaboration,P1 Critical,4,3.03,No,Closed
+TKT1526,2026-06-16,Network,P3 Medium,24,31.25,Yes,Closed
+TKT0109,2026-06-17,Hardware,P3 Medium,24,28.2,Yes,Closed
+TKT0237,2026-06-17,Hardware,P2 High,8,5.6,No,Closed
+TKT0383,2026-06-17,Software Issue,P2 High,8,,No,Open
+TKT0698,2026-06-17,Network,P3 Medium,24,,No,Open
+TKT0907,2026-06-17,Network,P3 Medium,24,19.55,No,Closed
+TKT1212,2026-06-17,Software Issue,P2 High,8,9.31,Yes,Closed
+TKT1806,2026-06-17,Network,P2 High,8,8.6,Yes,Closed
+TKT1918,2026-06-17,Software Issue,P4 Low,48,8.82,No,Closed
+TKT0112,2026-06-18,Hardware,P3 Medium,24,20.66,No,Closed
+TKT0302,2026-06-18,Login & Access,P2 High,8,2.05,No,Closed
+TKT0308,2026-06-18,Email & Collaboration,P3 Medium,24,15.12,No,Closed
+TKT0376,2026-06-18,Network,P2 High,8,14.69,Yes,Closed
+TKT0490,2026-06-18,Network,P2 High,8,11.43,Yes,Closed
+TKT0506,2026-06-18,Login & Access,P1 Critical,4,,No,Open
+TKT0564,2026-06-18,Login & Access,P3 Medium,24,15.96,No,Closed
+TKT0748,2026-06-18,Hardware,P3 Medium,24,1.28,No,Closed
+TKT0868,2026-06-18,Email & Collaboration,P3 Medium,24,25.5,Yes,Closed
+TKT1005,2026-06-18,Software Issue,P3 Medium,24,24.12,Yes,Closed
+TKT1252,2026-06-18,Email & Collaboration,P3 Medium,24,17.62,No,Closed
+TKT1271,2026-06-18,Software Issue,P3 Medium,24,13.74,No,Closed
+TKT1279,2026-06-18,Login & Access,P4 Low,48,35.21,No,Closed
+TKT1295,2026-06-18,Hardware,P3 Medium,24,,No,Open
+TKT1386,2026-06-18,Login & Access,P4 Low,48,17.59,No,Closed
+TKT1458,2026-06-18,Software Issue,P3 Medium,24,21.14,No,Closed
+TKT1742,2026-06-18,Software Issue,P4 Low,48,34.25,No,Closed
+TKT1780,2026-06-18,Login & Access,P4 Low,48,0.5,No,Closed
+TKT1801,2026-06-18,Login & Access,P3 Medium,24,8.4,No,Closed
+TKT0026,2026-06-19,Login & Access,P3 Medium,24,7.59,No,Closed
+TKT0260,2026-06-19,Hardware,P4 Low,48,,No,Open
+TKT0618,2026-06-19,Software Issue,P2 High,8,,No,Open
+TKT0720,2026-06-19,Email & Collaboration,P4 Low,48,41.94,No,Closed
+TKT0908,2026-06-19,Login & Access,P2 High,8,2.44,No,Closed
+TKT0955,2026-06-19,Email & Collaboration,P2 High,8,5.23,No,Closed
+TKT1322,2026-06-19,Email & Collaboration,P2 High,8,5.48,No,Closed
+TKT1673,2026-06-19,Software Issue,P3 Medium,24,9.67,No,Closed
+TKT1388,2026-06-20,Login & Access,P3 Medium,24,12.67,No,Closed
+TKT1536,2026-06-20,Hardware,P2 High,8,9.29,Yes,Closed
+TKT1906,2026-06-20,Network,P4 Low,48,12.36,No,Closed
+TKT1914,2026-06-20,Software Issue,P4 Low,48,27.96,No,Closed
+TKT0058,2026-06-21,Hardware,P3 Medium,24,18.92,No,Closed
+TKT0106,2026-06-21,Network,P2 High,8,8.95,Yes,Closed
+TKT0310,2026-06-21,Software Issue,P2 High,8,3.37,No,Closed
+TKT0364,2026-06-21,Software Issue,P2 High,8,0.5,No,Closed
+TKT0405,2026-06-21,Software Issue,P2 High,8,,No,Open
+TKT0647,2026-06-21,Email & Collaboration,P2 High,8,8.66,Yes,Closed
+TKT0815,2026-06-21,Network,P3 Medium,24,19.99,No,Closed
+TKT0994,2026-06-21,Email & Collaboration,P3 Medium,24,15.84,No,Closed
+TKT1098,2026-06-21,Network,P4 Low,48,57.18,Yes,Closed
+TKT1400,2026-06-21,Email & Collaboration,P3 Medium,24,20.35,No,Closed
+TKT1424,2026-06-21,Login & Access,P1 Critical,4,2.22,No,Closed
+TKT1545,2026-06-21,Login & Access,P3 Medium,24,20.41,No,Closed
+TKT1654,2026-06-21,Email & Collaboration,P3 Medium,24,16.34,No,Closed
+TKT1845,2026-06-21,Software Issue,P2 High,8,8.17,Yes,Closed
+TKT0095,2026-06-22,Hardware,P3 Medium,24,10.63,No,Closed
+TKT0301,2026-06-22,Email & Collaboration,P3 Medium,24,25.57,Yes,Closed
+TKT0521,2026-06-22,Hardware,P4 Low,48,24.15,No,Closed
+TKT0817,2026-06-22,Network,P2 High,8,0.5,No,Closed
+TKT0925,2026-06-22,Hardware,P3 Medium,24,22.26,No,Closed
+TKT0959,2026-06-22,Network,P2 High,8,3.38,No,Closed
+TKT0990,2026-06-22,Network,P4 Low,48,6.02,No,Closed
+TKT1056,2026-06-22,Hardware,P2 High,8,,No,Open
+TKT1168,2026-06-22,Software Issue,P2 High,8,0.92,No,Closed
+TKT1299,2026-06-22,Login & Access,P1 Critical,4,4.55,Yes,Closed
+TKT1538,2026-06-22,Software Issue,P4 Low,48,14.63,No,Closed
+TKT1859,2026-06-22,Software Issue,P2 High,8,7.1,No,Closed
+TKT1930,2026-06-22,Network,P4 Low,48,0.5,No,Closed
+TKT0070,2026-06-23,Login & Access,P4 Low,48,22.29,No,Closed
+TKT0079,2026-06-23,Software Issue,P3 Medium,24,34.18,Yes,Closed
+TKT0174,2026-06-23,Email & Collaboration,P3 Medium,24,30.94,Yes,Closed
+TKT0384,2026-06-23,Hardware,P4 Low,48,37.95,No,Closed
+TKT0429,2026-06-23,Login & Access,P3 Medium,24,26.41,Yes,Closed
+TKT0432,2026-06-23,Email & Collaboration,P3 Medium,24,6.38,No,Closed
+TKT0682,2026-06-23,Software Issue,P4 Low,48,46.01,No,Closed
+TKT0716,2026-06-23,Software Issue,P1 Critical,4,2.77,No,Closed
+TKT0756,2026-06-23,Login & Access,P2 High,8,3.35,No,Closed
+TKT1408,2026-06-23,Network,P3 Medium,24,16.46,No,Closed
+TKT1476,2026-06-23,Network,P3 Medium,24,27.25,Yes,Closed
+TKT1620,2026-06-23,Network,P3 Medium,24,10.66,No,Closed
+TKT1737,2026-06-23,Software Issue,P4 Low,48,32.72,No,Closed
+TKT1756,2026-06-23,Network,P3 Medium,24,6.89,No,Closed
+TKT1797,2026-06-23,Software Issue,P3 Medium,24,19.35,No,Closed
+TKT0228,2026-06-24,Software Issue,P3 Medium,24,15.11,No,Closed
+TKT0348,2026-06-24,Hardware,P2 High,8,7.81,No,Closed
+TKT1099,2026-06-24,Network,P3 Medium,24,4.9,No,Closed
+TKT1351,2026-06-24,Software Issue,P1 Critical,4,5.44,Yes,Closed
+TKT1537,2026-06-24,Software Issue,P2 High,8,2.84,No,Closed
+TKT1657,2026-06-24,Login & Access,P3 Medium,24,9.08,No,Closed
+TKT1664,2026-06-24,Login & Access,P2 High,8,0.5,No,Closed
+TKT1804,2026-06-24,Email & Collaboration,P2 High,8,7.39,No,Closed
+TKT1884,2026-06-24,Login & Access,P4 Low,48,36.5,No,Closed
+TKT0875,2026-06-25,Login & Access,P4 Low,48,48.43,Yes,Closed
+TKT0972,2026-06-25,Network,P2 High,8,3.43,No,Closed
+TKT1035,2026-06-25,Hardware,P3 Medium,24,8.94,No,Closed
+TKT1232,2026-06-25,Login & Access,P4 Low,48,38.39,No,Closed
+TKT1311,2026-06-25,Network,P3 Medium,24,22.31,No,Closed
+TKT1323,2026-06-25,Login & Access,P3 Medium,24,5.25,No,Closed
+TKT1702,2026-06-25,Software Issue,P3 Medium,24,12.98,No,Closed
+TKT1814,2026-06-25,Software Issue,P1 Critical,4,4.33,Yes,Closed
+TKT1842,2026-06-25,Email & Collaboration,P4 Low,48,18.88,No,Closed
+TKT1899,2026-06-25,Hardware,P2 High,8,3.47,No,Closed
+TKT0225,2026-06-26,Login & Access,P2 High,8,4.52,No,Closed
+TKT0366,2026-06-26,Login & Access,P3 Medium,24,12.65,No,Closed
+TKT0862,2026-06-26,Hardware,P4 Low,48,31.24,No,Closed
+TKT1174,2026-06-26,Login & Access,P4 Low,48,46.03,No,Closed
+TKT1187,2026-06-26,Network,P3 Medium,24,,No,Open
+TKT1262,2026-06-26,Software Issue,P1 Critical,4,1.21,No,Closed
+TKT0091,2026-06-27,Login & Access,P4 Low,48,18.19,No,Closed
+TKT0124,2026-06-27,Hardware,P3 Medium,24,17.87,No,Closed
+TKT0290,2026-06-27,Email & Collaboration,P2 High,8,12.71,Yes,Closed
+TKT1309,2026-06-27,Login & Access,P3 Medium,24,25.71,Yes,Closed
+TKT1346,2026-06-27,Software Issue,P3 Medium,24,3.97,No,Closed
+TKT1593,2026-06-27,Email & Collaboration,P3 Medium,24,6.43,No,Closed
+TKT1668,2026-06-27,Network,P3 Medium,24,42.2,Yes,Closed
+TKT1822,2026-06-27,Software Issue,P4 Low,48,20.56,No,Closed
+TKT1829,2026-06-27,Network,P2 High,8,8.12,Yes,Closed
+TKT1879,2026-06-27,Login & Access,P3 Medium,24,20.36,No,Closed
+TKT0189,2026-06-28,Software Issue,P1 Critical,4,3.59,No,Closed
+TKT0251,2026-06-28,Email & Collaboration,P3 Medium,24,29.98,Yes,Closed
+TKT0722,2026-06-28,Hardware,P2 High,8,10.1,Yes,Closed
+TKT1173,2026-06-28,Email & Collaboration,P3 Medium,24,15.11,No,Closed
+TKT1628,2026-06-28,Software Issue,P3 Medium,24,22.94,No,Closed
+TKT1812,2026-06-28,Software Issue,P4 Low,48,3.95,No,Closed
+TKT1818,2026-06-28,Email & Collaboration,P3 Medium,24,15.89,No,Closed
+TKT1901,2026-06-28,Email & Collaboration,P4 Low,48,12.31,No,Closed
+TKT0151,2026-06-29,Network,P2 High,8,5.23,No,Closed
+TKT0227,2026-06-29,Login & Access,P2 High,8,9.13,Yes,Closed
+TKT0381,2026-06-29,Network,P2 High,8,5.18,No,Closed
+TKT0539,2026-06-29,Login & Access,P3 Medium,24,36.58,Yes,Closed
+TKT0807,2026-06-29,Email & Collaboration,P3 Medium,24,31.29,Yes,Closed
+TKT0960,2026-06-29,Login & Access,P2 High,8,6.67,No,Closed
+TKT1069,2026-06-29,Login & Access,P3 Medium,24,18.35,No,Closed
+TKT1087,2026-06-29,Email & Collaboration,P2 High,8,,No,Open
+TKT1130,2026-06-29,Email & Collaboration,P3 Medium,24,17.09,No,Closed
+TKT1175,2026-06-29,Login & Access,P2 High,8,8.96,Yes,Closed
+TKT1578,2026-06-29,Software Issue,P2 High,8,5.02,No,Closed
+TKT1694,2026-06-29,Hardware,P2 High,8,,Yes,Open
+TKT1936,2026-06-29,Software Issue,P4 Low,48,54.77,Yes,Closed
+TKT1980,2026-06-29,Login & Access,P1 Critical,4,4.5,Yes,Closed

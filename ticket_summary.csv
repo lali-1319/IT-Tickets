@@ -1,0 +1,10 @@
+segment_type,segment,closed_tickets,avg_resolution_hours,sla_breach_pct
+Priority,P1 Critical,182,3.19,31.32
+Priority,P2 High,538,6.97,38.85
+Priority,P3 Medium,741,18.53,28.07
+Priority,P4 Low,386,30.24,14.51
+Category,Login & Access,475,16.25,31.16
+Category,Network,357,15.89,25.49
+Category,Software Issue,487,15.41,30.39
+Category,Hardware,286,16.43,22.38
+Category,Email & Collaboration,242,17.1,32.64
